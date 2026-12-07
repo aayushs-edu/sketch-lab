@@ -4,7 +4,7 @@
 
 Sketch Lab reads a photo of a hand-drawn physics setup (ramps, balls, boxes, pendulums, pulleys, springs), shows the student exactly what it read so they can fix it, asks them to predict the outcome, and then makes the pencil strokes themselves peel off the page and move with real physics, with forces, velocities and impulses drawn on. If the prediction was wrong, a tutor names the misconception, explains the result using the numbers the simulation measured, and asks one follow-up question.
 
-- **Live demo:** _add the Vercel URL here_ (no login; try a sample sketch or upload a photo)
+- **Live demo:** https://sketch-lab-opal.vercel.app (no login; try a sample sketch or upload a photo)
 - **Video:** _add the video link here_
 - Built for [Slay Hacks 2026](https://slayy-hacks.devpost.com/) (theme: Create with AI).
 

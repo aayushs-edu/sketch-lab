@@ -61,6 +61,6 @@ See the README sections "Limitations" and "Dependencies":
 Augmented Physics (UIST 2024) and LivePhys (2026) turn printed diagrams into simulations. Sketch Lab works from the student's own hand sketch, animates the drawing itself, and adds a predict, observe, explain loop.
 
 ## Links
-- Demo: _Vercel URL_ (no login; try a sample or upload a photo)
+- Demo: https://sketch-lab-opal.vercel.app (no login; try a sample or upload a photo)
 - Repo: https://github.com/aayushs-edu/sketch-lab
 - Video: _link_
