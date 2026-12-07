@@ -62,5 +62,5 @@ Augmented Physics (UIST 2024) and LivePhys (2026) turn printed diagrams into sim
 
 ## Links
 - Demo: _Vercel URL_ (no login; try a sample or upload a photo)
-- Repo: _GitHub URL_
+- Repo: https://github.com/aayushs-edu/sketch-lab
 - Video: _link_
