@@ -1,6 +1,7 @@
 // Correction screen: shows exactly what the parser read on the flattened page and lets the student fix it before
 // anything is simulated. Drag a shape to move it, drag its corner handles to resize, drag a ramp's end dots to change
 // its slope; change a type, edit a written mass, delete a shape or add a missing one.
+import { Plus, RotateCcw, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Point, Scene, Shape, ShapeType } from "./scene";
 
@@ -185,21 +186,23 @@ export default function Editor({ image, size, scene, original, onChange }: Props
               )}
               {s.confidence != null && s.confidence < LOW_CONFIDENCE && <span className="badge">check</span>}
               <button className="icon" onClick={() => remove(s.id)} aria-label={`Delete ${s.id}`} title="Delete">
-                ×
+                <X size={15} aria-hidden />
               </button>
             </li>
           ))}
         </ul>
         <div className="add">
-          <span className="muted">Add a missing shape:</span>
+          <span className="add-label">Add a missing shape</span>
           {TYPES.map((t) => (
             <button key={t} onClick={() => add(t)}>
-              + {t}
+              <Plus size={13} aria-hidden />
+              {t}
             </button>
           ))}
         </div>
         {sel && <p className="muted small">Selected: {sel.id}. Press Delete to remove it.</p>}
         <button className="link" onClick={() => onChange(original)}>
+          <RotateCcw size={14} aria-hidden />
           Undo all changes
         </button>
       </aside>

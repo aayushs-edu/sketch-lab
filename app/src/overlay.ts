@@ -236,7 +236,7 @@ export class Vectors {
     const fontPx = 13 / s;
     const labels: Label[] = [];
     ctx.save();
-    ctx.font = `600 ${fontPx}px ui-sans-serif, system-ui, -apple-system, sans-serif`;
+    ctx.font = `600 ${fontPx}px "Geist Variable", ui-sans-serif, system-ui, -apple-system, sans-serif`;
     ctx.textBaseline = "middle";
 
     // setup labels: ramp angles and written masses
@@ -335,7 +335,7 @@ export class Vectors {
     ctx.moveTo(x + PX_PER_M, y - 5 / s);
     ctx.lineTo(x + PX_PER_M, y + 5 / s);
     ctx.stroke();
-    ctx.font = `600 ${12 / s}px ui-sans-serif, system-ui, -apple-system, sans-serif`;
+    ctx.font = `600 ${12 / s}px "Geist Variable", ui-sans-serif, system-ui, -apple-system, sans-serif`;
     ctx.textBaseline = "middle";
     label(ctx, "1 m", x + PX_PER_M / 2, y - 12 / s, INK, s, "center");
     ctx.restore();

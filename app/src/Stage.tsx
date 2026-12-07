@@ -294,7 +294,7 @@ function draw(
     ctx.save();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const text = `${speed}× ${speed < 1 ? "slow motion" : "speed"}`;
-    ctx.font = "600 13px ui-sans-serif, system-ui, -apple-system, sans-serif";
+    ctx.font = "600 13px 'Geist Variable', ui-sans-serif, system-ui, -apple-system, sans-serif";
     const w = ctx.measureText(text).width + 20;
     ctx.fillStyle = "rgba(30, 28, 24, 0.75)";
     ctx.beginPath();
@@ -338,11 +338,11 @@ function drawLegend(ctx: CanvasRenderingContext2D, kinds: ArrowKind[], strobe: n
   ctx.roundRect(x, y, w, 26 + row * rows.length + extra, 8);
   ctx.fill();
   ctx.stroke();
-  ctx.font = "600 11px ui-sans-serif, system-ui, -apple-system, sans-serif";
+  ctx.font = "600 11px 'Geist Variable', ui-sans-serif, system-ui, -apple-system, sans-serif";
   ctx.textBaseline = "middle";
   ctx.fillStyle = "#77736a";
   ctx.fillText("ADDED BY SKETCH LAB", x + 10, y + 14);
-  ctx.font = "500 12px ui-sans-serif, system-ui, -apple-system, sans-serif";
+  ctx.font = "500 12px 'Geist Variable', ui-sans-serif, system-ui, -apple-system, sans-serif";
   rows.forEach(([color, text], i) => {
     const cy = y + 32 + i * row;
     ctx.strokeStyle = color;

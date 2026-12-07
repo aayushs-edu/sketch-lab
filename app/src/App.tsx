@@ -1,3 +1,4 @@
+import { Github } from "lucide-react";
 import { useEffect, useState } from "react";
 import { parseScene } from "./capture/api";
 import { detectPage, flattenPage, loadPhoto, type Quad } from "./capture/page";
@@ -94,6 +95,10 @@ export default function App() {
               </li>
             ))}
           </ol>
+          <a className="source-link" href="https://github.com/aayushs-edu/sketch-lab" target="_blank" rel="noreferrer">
+            <Github size={16} aria-hidden />
+            Source
+          </a>
         </header>
       )}
       <main>

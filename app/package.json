@@ -11,7 +11,10 @@
     "validate": "node scripts/validate.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/geist": "^5.3.1",
     "@techstark/opencv-js": "4.12.0-release.1",
+    "lucide-react": "^0.460.0",
     "matter-js": "0.20.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"

@@ -1,4 +1,5 @@
 // Predict, then run: one question the sketch can answer, the drawing comes to life, and the tutor explains.
+import { Check, X } from "lucide-react";
 import { useMemo, useRef, useState } from "react";
 import { buildWorld, type BuildOptions, type World } from "./physics";
 import { questionFor, type Choice, type Measure, type Outcome } from "./predict";
@@ -112,11 +113,13 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
           <div className="stage-tools">
             <div className="speed" role="group" aria-label="Playback speed">
               <span>Speed</span>
-              {SPEEDS.map((x) => (
-                <button key={x} className={x === speed ? "on" : ""} aria-pressed={x === speed} onClick={() => setSpeed(x)}>
-                  {x}×
-                </button>
-              ))}
+              <span className="speed-set">
+                {SPEEDS.map((x) => (
+                  <button key={x} className={x === speed ? "on" : ""} aria-pressed={x === speed} onClick={() => setSpeed(x)}>
+                    {x}×
+                  </button>
+                ))}
+              </span>
             </div>
             <label>
               <input type="checkbox" checked={showVectors} onChange={(e) => setShowVectors(e.target.checked)} /> Forces and velocity
@@ -135,18 +138,23 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
         <aside className="lab-panel">
           {question ? (
             <section className="card">
-              <p className="eyebrow">Predict first</p>
-              <h2>{question.prompt}</h2>
+              <h2 className="prompt">{question.prompt}</h2>
               {question.note && <p className="muted">{question.note}</p>}
               <div className="choices">
                 {question.choices.map((c) => (
                   <button
                     key={c.id}
-                    className={["choice", chosen?.id === c.id ? "picked" : "", outcome && c.id === outcome.correct ? "correct" : ""].join(" ")}
+                    className={[
+                      "choice",
+                      chosen?.id === c.id ? "picked" : "",
+                      outcome && c.id === outcome.correct ? "correct" : outcome && chosen?.id === c.id ? "missed" : "",
+                    ].join(" ")}
                     disabled={running}
                     onClick={() => choose(c)}
                   >
-                    {c.text}
+                    <span>{c.text}</span>
+                    {outcome && c.id === outcome.correct && <Check size={16} aria-label="what happened" />}
+                    {outcome && chosen?.id === c.id && c.id !== outcome.correct && <span className="tag">your prediction</span>}
                   </button>
                 ))}
               </div>
@@ -154,8 +162,7 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
             </section>
           ) : (
             <section className="card">
-              <p className="eyebrow">Run it</p>
-              <h2>Watch your drawing move</h2>
+              <h2 className="prompt">Watch your drawing move</h2>
               <p className="muted">
                 There is no prediction question for this setup yet. Questions exist for two balls of different mass on a ramp, two pendulums of different mass, and a box
                 on the floor.
@@ -170,7 +177,10 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
 
           {outcome && chosen && (
             <section className={`card result ${right ? "right" : "wrong"}`}>
-              <p className="eyebrow">{right ? "Your prediction was right" : "Not what you predicted"}</p>
+              <p className="verdict">
+                {right ? <Check size={15} aria-hidden /> : <X size={15} aria-hidden />}
+                {right ? "Your prediction was right" : "Not what you predicted"}
+              </p>
               <p className="headline">{outcome.headline}</p>
               {tutorBusy && <p className="status">The tutor is looking at the result…</p>}
               {reply && (
@@ -183,7 +193,7 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
                   <p>{reply.explanation}</p>
                   <p className="source">{reply.source === "gemini" ? "Explained by Gemini from Sketch Lab's measurements." : "Built-in explanation (the AI tutor was unavailable)."}</p>
                   <div className="follow">
-                    <p className="eyebrow">One more question</p>
+                    <h3>One more question</h3>
                     <p>{reply.followUp.question}</p>
                     <div className="choices">
                       {reply.followUp.choices.map((c, i) => (
@@ -229,7 +239,7 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean,
 
           {notes.length > 0 && (
             <section className="card subtle">
-              <p className="eyebrow">Assumptions</p>
+              <h3>Assumptions</h3>
               <ul className="notes">
                 {notes.map((n) => (
                   <li key={n}>{n}</li>
