@@ -1,0 +1,165 @@
+{
+  "image": "test_4401__desk.jpg",
+  "image_size": [
+    1109,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.29282317049327045,
+        0.21777525897438157,
+        0.6874756679891929,
+        0.2296997605324982
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.4523815376717237,
+        0.2275320556791844,
+        0.4957038634533948,
+        0.32794909568898795
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2 springs in series"
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.4546249212346921,
+        0.3279036482273189,
+        0.495375006365588,
+        0.42835611705967097
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.44673869868759114,
+        0.4289387013746733,
+        0.5079447163204587,
+        0.4718712242421359
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2772395833474199,
+        0.5886762002354214,
+        0.28721585760447776,
+        0.7295089054962378
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.2789578048653488,
+        0.7224556742421845,
+        0.7677629205861229,
+        0.7308057210737876
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring3",
+      "type": "spring",
+      "bbox": [
+        0.2842549969654078,
+        0.6706083123671338,
+        0.4856473071547454,
+        0.6932836686412107
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring4",
+      "type": "spring",
+      "bbox": [
+        0.28416390357243715,
+        0.6955740479061056,
+        0.4855651186293107,
+        0.7182544008137739
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.48546606125324354,
+        0.663833850691076,
+        0.5674119318411049,
+        0.7260495080843823
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "spring2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "box2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "test_4401 via simulated 'desk' capture"
+}

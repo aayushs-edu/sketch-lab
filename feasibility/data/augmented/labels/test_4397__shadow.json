@@ -1,0 +1,38 @@
+{
+  "image": "test_4397__shadow.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.2608333333333333,
+        0.238125,
+        0.3383333333333333,
+        0.3025
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.1775,
+        0.289375,
+        0.6608333333333334,
+        0.30625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4397 via simulated 'shadow' capture"
+}

@@ -1,0 +1,102 @@
+{
+  "image": "test_4399__webcam.jpg",
+  "image_size": [
+    1382,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.34465171738759637,
+        0.2289852106866236,
+        0.6706311260813409,
+        0.3829774426260026
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.349021584307075,
+          0.2304895339067246
+        ],
+        [
+          0.6705804350397268,
+          0.3692613859222691
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.3163732544831006,
+        0.19071523160219236,
+        0.3566271102199268,
+        0.22719698789516024
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.44735635543175506,
+        0.23446825566678287,
+        0.5223963088380179,
+        0.28895469027280507
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.27456547928270586,
+        0.28609053520344957,
+        0.33803720126471115,
+        0.3321039912284709
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.303752495023639,
+        0.18974099893361857,
+        0.4679681893127372,
+        0.29361844602764736
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "test_4399 via simulated 'webcam' capture"
+}

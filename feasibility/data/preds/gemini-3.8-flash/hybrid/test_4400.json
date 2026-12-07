@@ -1,0 +1,186 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.285,
+        0.211,
+        0.666,
+        0.227
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.432,
+        0.221,
+        0.489,
+        0.324
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.521,
+        0.219,
+        0.565,
+        0.323
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4266666666666667,
+        0.3225,
+        0.575,
+        0.39125
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M",
+      "refine": "opencv"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.273,
+        0.573,
+        0.284,
+        0.713
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.2733333333333333,
+        0.70125,
+        0.6366666666666667,
+        0.710625
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "spring3",
+      "type": "spring",
+      "bbox": [
+        0.28,
+        0.65,
+        0.479,
+        0.678
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "spring4",
+      "type": "spring",
+      "bbox": [
+        0.28,
+        0.674,
+        0.478,
+        0.705
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.4816666666666667,
+        0.64625,
+        0.5541666666666667,
+        0.703125
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M",
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "box2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 14.63,
+    "input_tokens": 1429,
+    "output_tokens": 823,
+    "thinking_tokens": 800,
+    "cached": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "image": "test_4397__webcam.jpg",
+  "image_size": [
+    1600,
+    900
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.41457507425457735,
+        0.2686883120383997,
+        0.4449980177543181,
+        0.3289230939751785
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.3834985744076338,
+        0.3154301330438334,
+        0.5669317121992851,
+        0.33261412103726623
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4397 via simulated 'webcam' capture"
+}

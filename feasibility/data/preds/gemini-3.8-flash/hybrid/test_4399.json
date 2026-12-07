@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.435,
+        0.24125,
+        0.6158333333333333,
+        0.301875
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.435,
+          0.24125
+        ],
+        [
+          0.6158333333333333,
+          0.301875
+        ]
+      ],
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.3482300043106079,
+        0.18929750323295594,
+        0.3844366725285848,
+        0.2164525043964386
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.477,
+        0.222,
+        0.549,
+        0.271
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m1",
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.305,
+        0.272,
+        0.369,
+        0.314
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m2",
+      "refine": "model"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.37583333333333335,
+        0.18625,
+        0.385,
+        0.28
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 12.07,
+    "input_tokens": 1429,
+    "output_tokens": 473,
+    "thinking_tokens": 648,
+    "cached": false
+  }
+}

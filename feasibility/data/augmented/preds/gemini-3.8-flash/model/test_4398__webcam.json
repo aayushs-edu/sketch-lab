@@ -1,0 +1,114 @@
+{
+  "image_size": [
+    1164,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.204,
+        0.212,
+        0.677,
+        0.358
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.649,
+          0.212
+        ],
+        [
+          0.206,
+          0.358
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.45,
+        0.22,
+        0.516,
+        0.267
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.686,
+        0.174,
+        0.742,
+        0.22
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.51,
+        0.176,
+        0.755,
+        0.26
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.706,
+        0.254,
+        0.792,
+        0.301
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m1"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 14.58,
+    "input_tokens": 1429,
+    "output_tokens": 502,
+    "thinking_tokens": 957,
+    "cached": false
+  }
+}

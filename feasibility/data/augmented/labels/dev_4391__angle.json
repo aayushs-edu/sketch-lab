@@ -1,0 +1,60 @@
+{
+  "image": "dev_4391__angle.jpg",
+  "image_size": [
+    1231,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.21919427967050867,
+        0.2832756890070479,
+        0.5356653916095513,
+        0.43438857923430524
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.26012172603022277,
+          0.30485962519061205
+        ],
+        [
+          0.48918615624113415,
+          0.4253809990218194
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.27122171557165076,
+        0.27899574505339936,
+        0.33491421953461614,
+        0.32692458467600205
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.5843751964049938,
+        0.38335948105463447,
+        0.7332868047264477,
+        0.4500200386283748
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "dev_4391 via simulated 'angle' capture"
+}

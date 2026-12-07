@@ -1,0 +1,111 @@
+{
+  "image": "test_4403__angle.jpg",
+  "image_size": [
+    1291,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.28540773567894145,
+        0.22606477713905374,
+        0.6316143249363464,
+        0.23516602704085832
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.31740638992801073,
+        0.23357483332789744,
+        0.43092915975866963,
+        0.42799821266506693
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "3/2 l"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.2826881116569579,
+        0.424115401289828,
+        0.3337947403925528,
+        0.45887598129416773
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2536964550708401,
+        0.5631722852621968,
+        0.6469997573490481,
+        0.5723618489336167
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope2",
+      "type": "rope",
+      "bbox": [
+        0.3320667546976424,
+        0.5706825844664608,
+        0.43506554607331493,
+        0.6604487541660456
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1/2 l"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.300865954355932,
+        0.6514650391548887,
+        0.349268671713781,
+        0.6847978574414924
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1kg"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "anchor1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "anchor2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "test_4403 via simulated 'angle' capture"
+}

@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.43916666666666665,
+        0.2425,
+        0.5858333333333333,
+        0.291875
+      ],
+      "confidence": 0.98,
+      "incline": [
+        [
+          0.43916666666666665,
+          0.2425
+        ],
+        [
+          0.5858333333333333,
+          0.291875
+        ]
+      ],
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.34712665716807045,
+        0.18909499287605286,
+        0.3842066558202108,
+        0.21690499186515808
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.474,
+        0.223,
+        0.549,
+        0.271
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m_1",
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.31166666666666665,
+        0.2925,
+        0.3641666666666667,
+        0.318125
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m_2",
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.3075,
+        0.289375,
+        0.525,
+        0.2925
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 16.33,
+    "input_tokens": 1429,
+    "output_tokens": 473,
+    "thinking_tokens": 1128,
+    "cached": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "image": "test_4397__desk.jpg",
+  "image_size": [
+    1259,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.25556877096461333,
+        0.2330672647359915,
+        0.33553344257934214,
+        0.29931347852719986
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.1696823399796726,
+        0.28540949870467225,
+        0.6676114438949468,
+        0.30404375574144626
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4397 via simulated 'desk' capture"
+}

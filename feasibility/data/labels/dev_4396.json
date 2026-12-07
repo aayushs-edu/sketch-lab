@@ -1,0 +1,123 @@
+{
+  "image": "dev_4396.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.2841666666666667,
+        0.1875,
+        0.6991666666666667,
+        0.2025
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.45166666666666666,
+        0.195625,
+        0.505,
+        0.315625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.47,
+        0.314375,
+        0.5183333333333333,
+        0.353125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.285,
+        0.58875,
+        0.29833333333333334,
+        0.745
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.28833333333333333,
+        0.72,
+        0.8258333333333333,
+        0.745
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.295,
+        0.680625,
+        0.5183333333333333,
+        0.713125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5166666666666667,
+        0.661875,
+        0.6083333333333333,
+        0.73125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ]
+}

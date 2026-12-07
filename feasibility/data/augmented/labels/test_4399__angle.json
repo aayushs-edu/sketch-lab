@@ -1,0 +1,102 @@
+{
+  "image": "test_4399__angle.jpg",
+  "image_size": [
+    1033,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.34003090611122194,
+        0.22760907943317213,
+        0.6676307880032111,
+        0.38073261340501086
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.3442531257611194,
+          0.2290947853176994
+        ],
+        [
+          0.6675941030556937,
+          0.3672231989839454
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.31178062182110977,
+        0.19015887414182306,
+        0.3517937418720956,
+        0.22591001255642149
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.44246185938873633,
+        0.23339394832163762,
+        0.5178175203861185,
+        0.28719160290601026
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.2704409834190032,
+        0.28293155423135014,
+        0.3333766968115099,
+        0.3281677311518898
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.2993197547130426,
+        0.1891734529450601,
+        0.46313618482499336,
+        0.2914339541400882
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "test_4399 via simulated 'angle' capture"
+}

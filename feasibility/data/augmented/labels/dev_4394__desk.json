@@ -1,0 +1,111 @@
+{
+  "image": "dev_4394__desk.jpg",
+  "image_size": [
+    1568,
+    1307
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.47041478773957235,
+        0.4206196091519701,
+        0.7947688783506122,
+        0.5945777553502409
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5546288675904515,
+        0.5061699171241238,
+        0.6357172162148675,
+        0.836904342358091
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.5102689465008143,
+        0.8129630941242587,
+        0.5796536263374182,
+        0.9638176919587925
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.4497655316135346,
+        0.9711440398635317,
+        0.8041528729353008,
+        1
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope2",
+      "type": "rope",
+      "bbox": [
+        0.4673390570692948,
+        1.1616220055658144,
+        0.6419746533588069,
+        1
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.3775335273267626,
+        1.6483592862318537,
+        0.4814738062233202,
+        1
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "4kg"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "anchor1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "anchor2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "dev_4394 via simulated 'desk' capture"
+}

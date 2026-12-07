@@ -1,0 +1,120 @@
+{
+  "image": "test_4398__desk.jpg",
+  "image_size": [
+    1274,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.2051937905575656,
+        0.23290160429509804,
+        0.6710591044473279,
+        0.413251325488668
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.6364868813632497,
+          0.24145358763320404
+        ],
+        [
+          0.20606020283920423,
+          0.4011494115113907
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.6825797740502896,
+        0.20192618217538877,
+        0.7336639273837915,
+        0.2437887840240807
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.6362407971029221,
+        0.2217105744174569,
+        0.688089638374647,
+        0.2708729449337365
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4496964318630486,
+        0.24998835773791628,
+        0.5130713038349317,
+        0.3012623516764056
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.7039703025721601,
+        0.288759890269202,
+        0.7900582256993481,
+        0.3388426975349068
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5057366453488081,
+        0.1956372131734832,
+        0.7461851808585205,
+        0.2946468235419743
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "anchor1",
+      "kind": "pivot"
+    }
+  ],
+  "derived_from": "test_4398 via simulated 'desk' capture"
+}

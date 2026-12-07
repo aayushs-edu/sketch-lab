@@ -1,0 +1,138 @@
+{
+  "image_size": [
+    1108,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.276,
+        0.173,
+        0.714,
+        0.195
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.449,
+        0.19,
+        0.518,
+        0.307
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.468,
+        0.304,
+        0.526,
+        0.348
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m",
+      "refine": "model"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2842960288808664,
+        0.6766581632653061,
+        0.296028880866426,
+        0.7487244897959183
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.281,
+        0.722,
+        0.843,
+        0.751
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.30234657039711194,
+        0.6983418367346939,
+        0.48646209386281586,
+        0.7130102040816326
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.516,
+        0.661,
+        0.614,
+        0.737
+      ],
+      "confidence": 0.96,
+      "incline": null,
+      "annotation": "m",
+      "refine": "model"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 12.83,
+    "input_tokens": 1457,
+    "output_tokens": 645,
+    "thinking_tokens": 924,
+    "cached": false
+  }
+}

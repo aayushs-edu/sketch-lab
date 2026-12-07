@@ -1,0 +1,109 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.204,
+        0.247,
+        0.628,
+        0.433
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.211,
+          0.252
+        ],
+        [
+          0.626,
+          0.419
+        ]
+      ],
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.2695033423105876,
+        0.21725249528884888,
+        0.36583001136779786,
+        0.2894974970817566
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2kg",
+      "refine": "opencv"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.3660733191172282,
+        0.28967999696731567,
+        0.40025999387105304,
+        0.3153200030326843
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": "1kg",
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.35,
+        0.278125,
+        0.3725,
+        0.295
+      ],
+      "confidence": 0.85,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.705,
+        0.391875,
+        0.8483333333333334,
+        0.4475
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 18.37,
+    "input_tokens": 1429,
+    "output_tokens": 554,
+    "thinking_tokens": 1251,
+    "cached": false
+  }
+}

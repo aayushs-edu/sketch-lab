@@ -1,0 +1,177 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.284,
+        0.211,
+        0.665,
+        0.226
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.434,
+        0.22,
+        0.492,
+        0.323
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.517,
+        0.216,
+        0.569,
+        0.321
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.424,
+        0.321,
+        0.578,
+        0.392
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.274,
+        0.573,
+        0.286,
+        0.712
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.274,
+        0.699,
+        0.759,
+        0.713
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring3",
+      "type": "spring",
+      "bbox": [
+        0.28,
+        0.648,
+        0.483,
+        0.678
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring4",
+      "type": "spring",
+      "bbox": [
+        0.28,
+        0.674,
+        0.483,
+        0.705
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.478,
+        0.643,
+        0.56,
+        0.704
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "box2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 16.38,
+    "input_tokens": 1429,
+    "output_tokens": 1105,
+    "thinking_tokens": 783,
+    "cached": false
+  }
+}

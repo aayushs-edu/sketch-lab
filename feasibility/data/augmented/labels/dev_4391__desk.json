@@ -1,0 +1,60 @@
+{
+  "image": "dev_4391__desk.jpg",
+  "image_size": [
+    1144,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.19609701320947495,
+        0.25668224575316423,
+        0.6299312204639564,
+        0.46220118715565517
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.22922053499680892,
+          0.260555346572305
+        ],
+        [
+          0.5863135694022873,
+          0.4524931945028835
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.25316656051910474,
+        0.22779070673860946,
+        0.3435387173198011,
+        0.2972628572050671
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.7059244715120591,
+        0.40373321575375065,
+        0.8691301684329592,
+        0.485710681137301
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "dev_4391 via simulated 'desk' capture"
+}

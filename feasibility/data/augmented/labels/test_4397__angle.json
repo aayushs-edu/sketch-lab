@@ -1,0 +1,38 @@
+{
+  "image": "test_4397__angle.jpg",
+  "image_size": [
+    1146,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.2520524941518478,
+        0.23376724978662275,
+        0.33260481159098765,
+        0.3000236964530421
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.16623912882904274,
+        0.2856568367440175,
+        0.6658703941716095,
+        0.3040603616363333
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4397 via simulated 'angle' capture"
+}

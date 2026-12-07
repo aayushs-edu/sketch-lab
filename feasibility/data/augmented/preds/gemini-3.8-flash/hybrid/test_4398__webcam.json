@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1164,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.204,
+        0.212,
+        0.677,
+        0.358
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.649,
+          0.212
+        ],
+        [
+          0.206,
+          0.358
+        ]
+      ],
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.45,
+        0.22,
+        0.516,
+        0.267
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m2",
+      "refine": "model"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.673711359500885,
+        0.17538265883922577,
+        0.7410653233528137,
+        0.22538267076015472
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.51,
+        0.176,
+        0.755,
+        0.26
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.706,
+        0.254,
+        0.792,
+        0.301
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "m1",
+      "refine": "model"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 14.58,
+    "input_tokens": 1429,
+    "output_tokens": 502,
+    "thinking_tokens": 957,
+    "cached": false
+  }
+}

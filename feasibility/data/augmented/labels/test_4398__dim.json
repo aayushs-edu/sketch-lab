@@ -1,0 +1,120 @@
+{
+  "image": "test_4398__dim.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.21833333333333332,
+        0.21375,
+        0.6625,
+        0.36125
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.63,
+          0.215
+        ],
+        [
+          0.21916666666666668,
+          0.36
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.6733333333333333,
+        0.180625,
+        0.7208333333333333,
+        0.215625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.63,
+        0.198125,
+        0.6783333333333333,
+        0.239375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4533333333333333,
+        0.225,
+        0.5133333333333333,
+        0.268125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.6941666666666667,
+        0.254375,
+        0.7741666666666667,
+        0.295625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5066666666666667,
+        0.1775,
+        0.7325,
+        0.25875
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "anchor1",
+      "kind": "pivot"
+    }
+  ],
+  "derived_from": "test_4398 via simulated 'dim' capture"
+}

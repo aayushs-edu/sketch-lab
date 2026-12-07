@@ -1,0 +1,120 @@
+{
+  "image": "test_4398__webcam.jpg",
+  "image_size": [
+    1164,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.20436790376274142,
+        0.2073427720592791,
+        0.6758210621691779,
+        0.3674442828280469
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.6412125511310357,
+          0.21332840340385245
+        ],
+        [
+          0.20525801550071238,
+          0.35997893949939064
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.6873270343500306,
+        0.17763554891094402,
+        0.738567002618243,
+        0.2150279768465289
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.6408097483531712,
+        0.19557775081423528,
+        0.6929493145829145,
+        0.23953491103655092
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.45304570133704175,
+        0.22179846746269496,
+        0.5172034442525071,
+        0.2677419473371144
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.7081644049615669,
+        0.2555092995003223,
+        0.7942297120156482,
+        0.2999351280229728
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5096159544955334,
+        0.17254838248525423,
+        0.751073679378079,
+        0.26058218157055424
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "anchor1",
+      "kind": "pivot"
+    }
+  ],
+  "derived_from": "test_4398 via simulated 'webcam' capture"
+}

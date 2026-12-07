@@ -1,0 +1,104 @@
+{
+  "image_size": [
+    1068,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.195,
+        0.238,
+        0.631,
+        0.433
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.198,
+          0.247
+        ],
+        [
+          0.627,
+          0.415
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.259,
+        0.209,
+        0.363,
+        0.287
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.341,
+        0.272,
+        0.368,
+        0.292
+      ],
+      "confidence": 0.85,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.358,
+        0.283,
+        0.399,
+        0.314
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "1kg"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.708,
+        0.369,
+        0.874,
+        0.45
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 14.53,
+    "input_tokens": 1445,
+    "output_tokens": 555,
+    "thinking_tokens": 712,
+    "cached": false
+  }
+}

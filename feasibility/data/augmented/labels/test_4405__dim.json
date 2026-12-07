@@ -1,0 +1,60 @@
+{
+  "image": "test_4405__dim.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.25333333333333335,
+        0.27875,
+        0.51,
+        0.413125
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.26416666666666666,
+          0.28125
+        ],
+        [
+          0.5083333333333333,
+          0.411875
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.25583333333333336,
+        0.4075,
+        0.8858333333333334,
+        0.41375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.6558333333333334,
+        0.36375,
+        0.7216666666666667,
+        0.41
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4405 via simulated 'dim' capture"
+}

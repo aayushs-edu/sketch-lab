@@ -1,0 +1,73 @@
+{
+  "image": "test_4392__shadow.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.2025,
+        0.244375,
+        0.6258333333333334,
+        0.434375
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.23333333333333334,
+          0.248125
+        ],
+        [
+          0.5875,
+          0.42375
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.26916666666666667,
+        0.216875,
+        0.3675,
+        0.29
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.365,
+        0.28875,
+        0.4025,
+        0.31625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1kg"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.7016666666666667,
+        0.374375,
+        0.8608333333333333,
+        0.4525
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4392 via simulated 'shadow' capture"
+}

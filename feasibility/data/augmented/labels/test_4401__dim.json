@@ -1,0 +1,165 @@
+{
+  "image": "test_4401__dim.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.2975,
+        0.22375,
+        0.68,
+        0.235
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.4525,
+        0.233125,
+        0.49416666666666664,
+        0.33125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2 springs in series"
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.455,
+        0.33125,
+        0.49416666666666664,
+        0.429375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4475,
+        0.43,
+        0.5066666666666667,
+        0.471875
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2841666666666667,
+        0.58625,
+        0.29333333333333333,
+        0.72375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.28583333333333333,
+        0.716875,
+        0.7591666666666667,
+        0.724375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring3",
+      "type": "spring",
+      "bbox": [
+        0.29083333333333333,
+        0.66625,
+        0.48583333333333334,
+        0.688125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring4",
+      "type": "spring",
+      "bbox": [
+        0.29083333333333333,
+        0.690625,
+        0.48583333333333334,
+        0.7125
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.48583333333333334,
+        0.659375,
+        0.565,
+        0.72
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "spring2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "box2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "test_4401 via simulated 'dim' capture"
+}

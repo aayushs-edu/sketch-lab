@@ -1,0 +1,131 @@
+{
+  "image_size": [
+    1083,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.276,
+        0.178,
+        0.708,
+        0.196
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.451,
+        0.188,
+        0.513,
+        0.313
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.467,
+        0.312,
+        0.521,
+        0.351
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.277,
+        0.59,
+        0.295,
+        0.751
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.283,
+        0.724,
+        0.841,
+        0.752
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.291,
+        0.685,
+        0.517,
+        0.721
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.517,
+        0.666,
+        0.613,
+        0.737
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 20.95,
+    "input_tokens": 1445,
+    "output_tokens": 785,
+    "thinking_tokens": 1088,
+    "cached": false
+  }
+}

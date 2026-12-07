@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+.vercel/
+# raw model responses can be large; regenerate with run.py parse
+feasibility/data/**/preds/**/raw/
+# synthetic smoke-test outputs; regenerate with make_synthetic.py + run.py
+feasibility/data/smoke/
+# raw phone photos (and the capture-condition variants made from them) are kept private; the flattened pages,
+# labels, predictions and results are committed
+feasibility/data/photos/
+feasibility/data/augmented/photos/

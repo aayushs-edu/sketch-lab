@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.22666666666666666,
+        0.230625,
+        0.575,
+        0.3575
+      ],
+      "confidence": 0.98,
+      "incline": [
+        [
+          0.575,
+          0.230625
+        ],
+        [
+          0.22666666666666666,
+          0.3575
+        ]
+      ],
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.453,
+        0.224,
+        0.515,
+        0.269
+      ],
+      "confidence": 0.96,
+      "incline": null,
+      "annotation": "m_2",
+      "refine": "model"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.676376667022705,
+        0.18403249263763427,
+        0.723623332977295,
+        0.21946749210357666
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.6975,
+        0.2575,
+        0.7666666666666667,
+        0.29125
+      ],
+      "confidence": 0.96,
+      "incline": null,
+      "annotation": "m_1",
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.4558333333333333,
+        0.19875,
+        0.6775,
+        0.273125
+      ],
+      "confidence": 0.93,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 13.42,
+    "input_tokens": 1429,
+    "output_tokens": 474,
+    "thinking_tokens": 890,
+    "cached": false
+  }
+}

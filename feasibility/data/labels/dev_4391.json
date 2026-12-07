@@ -1,0 +1,59 @@
+{
+  "image": "dev_4391.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.20666666666666667,
+        0.26,
+        0.6266666666666667,
+        0.459375
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.23833333333333334,
+          0.26375
+        ],
+        [
+          0.585,
+          0.45
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.26166666666666666,
+        0.231875,
+        0.3491666666666667,
+        0.299375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.7008333333333333,
+        0.4025,
+        0.8583333333333333,
+        0.481875
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": []
+}

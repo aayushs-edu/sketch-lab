@@ -1,0 +1,124 @@
+{
+  "image": "dev_4396__webcam.jpg",
+  "image_size": [
+    1108,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.28283701841686165,
+        0.17545211734375316,
+        0.7077891883997608,
+        0.19119242463284616
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.45375796032694976,
+        0.18390989437593105,
+        0.5090674191931626,
+        0.3060480790208645
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4723558611554178,
+        0.30473896937522377,
+        0.5221480493419397,
+        0.34430275348499534
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2790185052166687,
+        0.5855097578973332,
+        0.29411828696680076,
+        0.7466015427248102
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.28246353857831374,
+        0.720772041475245,
+        0.8374105093238482,
+        0.7466964414484536
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.28962500699853044,
+        0.680136880711098,
+        0.5203795087945754,
+        0.7137286237769971
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5184127919805158,
+        0.6608794372088647,
+        0.613267518692369,
+        0.7324581034744705
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "dev_4396 via simulated 'webcam' capture"
+}

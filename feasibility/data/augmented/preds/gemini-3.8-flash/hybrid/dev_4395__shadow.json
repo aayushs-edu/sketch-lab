@@ -1,0 +1,91 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.43798666636149086,
+        0.23324000358581543,
+        0.5286800003051758,
+        0.3012600040435791
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.412,
+        0.232,
+        0.533,
+        0.421
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.37416666666666665,
+        0.363125,
+        0.4483333333333333,
+        0.4075
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2M",
+      "refine": "opencv"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5025,
+        0.41875,
+        0.5533333333333333,
+        0.44875
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M",
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 12.11,
+    "input_tokens": 1429,
+    "output_tokens": 362,
+    "thinking_tokens": 793,
+    "cached": false
+  }
+}

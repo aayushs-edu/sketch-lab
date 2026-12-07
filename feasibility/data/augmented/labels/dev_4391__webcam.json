@@ -1,0 +1,60 @@
+{
+  "image": "dev_4391__webcam.jpg",
+  "image_size": [
+    1253,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.19057454085291764,
+        0.24615933054062905,
+        0.6112569515680701,
+        0.44879456029307757
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.22174029526645478,
+          0.2510582717951911
+        ],
+        [
+          0.5692292386997854,
+          0.4383599601809783
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.24444999403557618,
+        0.21904199211193287,
+        0.33134308469219986,
+        0.28656542369094157
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.6832531640796187,
+        0.3891743022394342,
+        0.8447212868997724,
+        0.47087811975555555
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "dev_4391 via simulated 'webcam' capture"
+}

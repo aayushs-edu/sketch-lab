@@ -1,0 +1,118 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.292,
+        0.233,
+        0.631,
+        0.24
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.313,
+        0.235,
+        0.444,
+        0.426
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "3/2 l"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.289,
+        0.418,
+        0.342,
+        0.458
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.259,
+        0.559,
+        0.644,
+        0.569
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope2",
+      "type": "rope",
+      "bbox": [
+        0.332,
+        0.561,
+        0.444,
+        0.648
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "1/2 l"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.305,
+        0.639,
+        0.356,
+        0.678
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": "1kg"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "anchor1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "anchor2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 10.34,
+    "input_tokens": 1429,
+    "output_tokens": 530,
+    "thinking_tokens": 503,
+    "cached": false
+  }
+}

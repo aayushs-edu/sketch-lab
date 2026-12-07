@@ -1,0 +1,47 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.2625,
+        0.24125,
+        0.33416666666666667,
+        0.303125
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": "M",
+      "refine": "opencv"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.17916666666666667,
+        0.293125,
+        0.6625,
+        0.305625
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 10.48,
+    "input_tokens": 1429,
+    "output_tokens": 147,
+    "thinking_tokens": 654,
+    "cached": false
+  }
+}

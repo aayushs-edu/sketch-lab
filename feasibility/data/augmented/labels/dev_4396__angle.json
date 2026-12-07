@@ -1,0 +1,124 @@
+{
+  "image": "dev_4396__angle.jpg",
+  "image_size": [
+    1083,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.2765861517309937,
+        0.17968556060624793,
+        0.7047273498953311,
+        0.19516256637278784
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.44929967386468617,
+        0.18805838584363993,
+        0.5045190753941843,
+        0.31047908522832535
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4683928524928231,
+        0.30919037545056577,
+        0.5183478327779688,
+        0.3487518918021116
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.2777344641373367,
+        0.5894679105378826,
+        0.29162348132563,
+        0.7493576117553996
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.28127291527109105,
+        0.7237551705617231,
+        0.8372391309882814,
+        0.749726721594778
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.2881299824699092,
+        0.6834572406301558,
+        0.5189802863940288,
+        0.7168629204896901
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5171671553247663,
+        0.6643870590092998,
+        0.6120979454056922,
+        0.7354870697332886
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "dev_4396 via simulated 'angle' capture"
+}

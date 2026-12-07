@@ -1,0 +1,124 @@
+{
+  "image_size": [
+    1231,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.298,
+        0.263,
+        0.56,
+        0.292
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.34524776604386676,
+        0.27875,
+        0.40861088545897645,
+        0.39875
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.32510804703911567,
+        0.3956299960613251,
+        0.3621380943093815,
+        0.4241199886798859
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2kg",
+      "refine": "opencv"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.266,
+        0.548,
+        0.559,
+        0.572
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "rope2",
+      "type": "rope",
+      "bbox": [
+        0.26807473598700243,
+        0.55875,
+        0.40129975629569453,
+        0.69
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.21846953143345255,
+        0.6942099690437317,
+        0.2695889476835001,
+        0.733539969921112
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "4kg",
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "anchor1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "anchor2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 10.85,
+    "input_tokens": 1467,
+    "output_tokens": 699,
+    "thinking_tokens": 382,
+    "cached": false
+  }
+}

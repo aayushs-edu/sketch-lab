@@ -1,0 +1,165 @@
+{
+  "image": "test_4401__angle.jpg",
+  "image_size": [
+    1213,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.29354636867872386,
+        0.21773262008009225,
+        0.6869046816172275,
+        0.2293836207290292
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.4529431946043032,
+        0.22739455969967357,
+        0.4958068174257907,
+        0.3278610222583509
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2 springs in series"
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.45550062337204406,
+        0.3278450726963955,
+        0.4957950002016822,
+        0.4283211363601235
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.447780743874922,
+        0.42893976645042065,
+        0.508639055220517,
+        0.47183904534878995
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.27972362330172845,
+        0.5890244880587625,
+        0.2891839422650682,
+        0.7298460692032582
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.28143806356986645,
+        0.7225689960593967,
+        0.7683123460724159,
+        0.7304853594656389
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring3",
+      "type": "spring",
+      "bbox": [
+        0.2865897881191859,
+        0.6708594503316743,
+        0.4871829955449194,
+        0.6933565347113871
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring4",
+      "type": "spring",
+      "bbox": [
+        0.28658441289849973,
+        0.6958216433689476,
+        0.487179959015869,
+        0.7183206504126769
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.4871762995149967,
+        0.663780984078844,
+        0.5686126217500128,
+        0.725905059556935
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "spring2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring3",
+      "to": "box2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring4",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "test_4401 via simulated 'angle' capture"
+}

@@ -1,0 +1,1163 @@
+{
+  "model": "gemini-3.8-flash",
+  "methods": {
+    "model": {
+      "sketches": 13,
+      "shapes": 68,
+      "recall": 0.9852941176470589,
+      "precision": 1.0,
+      "type_acc": 0.9852941176470589,
+      "median_center_err_pct": 0.12167008281627384,
+      "mean_center_err_pct": 0.1725074850699988,
+      "mean_iou": 0.8876853721288692,
+      "median_ramp_angle_err_deg": 2.3901195475911035,
+      "connection_recall": 0.972972972972973,
+      "perfect_sketches": 12,
+      "opencv_refined_frac": null,
+      "median_latency_s": 12.83,
+      "per_type": {
+        "ramp": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.08549758327394312
+        },
+        "ball": {
+          "n": 9,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.06096928848807909
+        },
+        "box": {
+          "n": 16,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.11070325277637161
+        },
+        "rope": {
+          "n": 7,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.222711534361719
+        },
+        "pulley": {
+          "n": 3,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.0825725509710255
+        },
+        "spring": {
+          "n": 10,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.20938013958386764
+        },
+        "anchor": {
+          "n": 11,
+          "recall": 0.9090909090909091,
+          "type_acc": 0.9090909090909091,
+          "median_center_err_pct": 0.13152225248758456
+        },
+        "ground": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.10077735952331845
+        }
+      },
+      "confusion": {}
+    },
+    "hybrid": {
+      "sketches": 13,
+      "shapes": 68,
+      "recall": 0.9705882352941176,
+      "precision": 0.9850746268656716,
+      "type_acc": 0.9411764705882353,
+      "median_center_err_pct": 0.15947491447451412,
+      "mean_center_err_pct": 0.4259125884923952,
+      "mean_iou": 0.8280564086478425,
+      "median_ramp_angle_err_deg": 2.3901195475911035,
+      "connection_recall": 0.8918918918918919,
+      "perfect_sketches": 10,
+      "opencv_refined_frac": 0.22727272727272727,
+      "median_latency_s": 12.83,
+      "per_type": {
+        "ramp": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.08549758327394312
+        },
+        "ball": {
+          "n": 9,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.1538896924969916
+        },
+        "box": {
+          "n": 16,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.11070325277637161
+        },
+        "rope": {
+          "n": 7,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.222711534361719
+        },
+        "pulley": {
+          "n": 3,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.347238820365926
+        },
+        "spring": {
+          "n": 10,
+          "recall": 1.0,
+          "type_acc": 0.9,
+          "median_center_err_pct": 0.24734231451029964
+        },
+        "anchor": {
+          "n": 11,
+          "recall": 0.8181818181818182,
+          "type_acc": 0.7272727272727273,
+          "median_center_err_pct": 0.16013389865834998
+        },
+        "ground": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.10077735952331845
+        }
+      },
+      "confusion": {
+        "anchor -> spring": 1,
+        "spring -> anchor": 1
+      }
+    }
+  },
+  "sketches": [
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.06823751350064672,
+          "iou": 0.9703361279490126,
+          "refine": null,
+          "angle_err_deg": 5.258691221299841
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.029119493735720967,
+          "iou": 0.9443326967353609,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.23060590438556233,
+          "iou": 0.9349400973495571,
+          "refine": null
+        }
+      ],
+      "n_gt": 3,
+      "n_pred": 3,
+      "n_matched": 3,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 8.79,
+        "input_tokens": 1438,
+        "output_tokens": 231,
+        "thinking_tokens": 340,
+        "cached": false
+      },
+      "sketch": "dev_4391__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.15881593029067823,
+          "iou": 0.8827431620857621,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.222711534361719,
+          "iou": 0.8217290509398095,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.26758787828582026,
+          "iou": 0.8287596766980219,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.16589800449759678,
+          "iou": 0.9092416324051985,
+          "refine": null
+        },
+        {
+          "gt_id": "rope2",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope2",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.20447648227182344,
+          "iou": 0.8765760672401248,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.1595770054170543,
+          "iou": 0.8104205728169512,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 6,
+      "n_matched": 6,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 12.83,
+        "input_tokens": 1429,
+        "output_tokens": 701,
+        "thinking_tokens": 736,
+        "cached": false
+      },
+      "sketch": "dev_4394__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.025542269576886198,
+          "iou": 0.6024742562929073,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.07203724952643727,
+          "iou": 0.8631497886964741,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.057914612322903215,
+          "iou": 0.9491758122817293,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.0772753201174481,
+          "iou": 0.9467609299042057,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 3,
+      "conn_hits": 3,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 17.02,
+        "input_tokens": 1465,
+        "output_tokens": 490,
+        "thinking_tokens": 834,
+        "cached": false
+      },
+      "sketch": "dev_4395__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.05822342033696848,
+          "iou": 0.9355639068977911,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.31176445562634886,
+          "iou": 0.7632197654563968,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.12167008281627384,
+          "iou": 0.8059224966009522,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.2616718693257345,
+          "iou": 0.8680639427709398,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.2553281876137392,
+          "iou": 0.8499156637470814,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.22677919306080274,
+          "iou": 0.8425053951590191,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.19646333447885173,
+          "iou": 0.9086664087341169,
+          "refine": null
+        }
+      ],
+      "n_gt": 7,
+      "n_pred": 7,
+      "n_matched": 7,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 12.83,
+        "input_tokens": 1457,
+        "output_tokens": 645,
+        "thinking_tokens": 924,
+        "cached": false
+      },
+      "sketch": "dev_4396__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.055506003817666516,
+          "iou": 0.9570532002307408,
+          "refine": null,
+          "angle_err_deg": 4.342128689583159
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.027971738782183876,
+          "iou": 0.8894309678277078,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.06096928848807909,
+          "iou": 0.9458307410596802,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.07802647224290582,
+          "iou": 0.9518994201479969,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 11.97,
+        "input_tokens": 1465,
+        "output_tokens": 391,
+        "thinking_tokens": 676,
+        "cached": false
+      },
+      "sketch": "test_4392__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.08512271715760623,
+          "iou": 0.9355138596829685,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.09964459037204945,
+          "iou": 0.9302229054434542,
+          "refine": null
+        }
+      ],
+      "n_gt": 2,
+      "n_pred": 2,
+      "n_matched": 2,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 11.15,
+        "input_tokens": 1465,
+        "output_tokens": 196,
+        "thinking_tokens": 632,
+        "cached": false
+      },
+      "sketch": "test_4397__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.1936999176309226,
+          "iou": 0.9092010892060808,
+          "refine": null,
+          "angle_err_deg": 0.4381104055990477
+        },
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.0825725509710255,
+          "iou": 0.7437837037619524,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": false
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.16260063268121042,
+          "iou": 0.8881496560073103,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.13216775169021622,
+          "iou": 0.8993998261453758,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.17254943295864042,
+          "iou": 0.938105850034119,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 5,
+      "n_matched": 5,
+      "n_conn": 4,
+      "conn_hits": 3,
+      "perfect": false,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 14.58,
+        "input_tokens": 1429,
+        "output_tokens": 502,
+        "thinking_tokens": 957,
+        "cached": false
+      },
+      "sketch": "test_4398__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 1.6248619985612147,
+          "iou": 0.753761701707071,
+          "refine": null,
+          "angle_err_deg": 5.730348447874981
+        },
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.347238820365926,
+          "iou": 0.7519823714920275,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.21931303948577996,
+          "iou": 0.8660290901127519,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.15003257512697957,
+          "iou": 0.9020490291724508,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.5782965001498651,
+          "iou": 0.8628938305319224,
+          "refine": null
+        }
+      ],
+      "n_gt": 5,
+      "n_pred": 5,
+      "n_matched": 5,
+      "n_conn": 3,
+      "conn_hits": 3,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 8.22,
+        "input_tokens": 1450,
+        "output_tokens": 396,
+        "thinking_tokens": 436,
+        "cached": false
+      },
+      "sketch": "test_4399__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.09694421961289434,
+          "iou": 0.9616907397352359,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.19198108610693254,
+          "iou": 0.8899477063368318,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.2458253372030144,
+          "iou": 0.8277327118309284,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.05426059029979007,
+          "iou": 0.9341623553671896,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.18774771976271223,
+          "iou": 0.9228478111791287,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.06903194335009533,
+          "iou": 0.9423916867921122,
+          "refine": null
+        },
+        {
+          "gt_id": "spring3",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring3",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.281027956504405,
+          "iou": 0.9090533340807835,
+          "refine": null
+        },
+        {
+          "gt_id": "spring4",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring4",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.24885929181758493,
+          "iou": 0.8556760982938294,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.04283474922281556,
+          "iou": 0.9301158675401691,
+          "refine": null
+        }
+      ],
+      "n_gt": 9,
+      "n_pred": 9,
+      "n_matched": 9,
+      "n_conn": 8,
+      "conn_hits": 8,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 15.28,
+        "input_tokens": 1465,
+        "output_tokens": 1105,
+        "thinking_tokens": 902,
+        "cached": false
+      },
+      "sketch": "test_4400__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.06036928691198649,
+          "iou": 0.9519723639830445,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.11252408529422273,
+          "iou": 0.9405866013101765,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.05696310596697696,
+          "iou": 0.9222717175492982,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.04568289187615945,
+          "iou": 0.9689803381265714,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.08364373139364085,
+          "iou": 0.9627120152724356,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.10191012867458746,
+          "iou": 0.9564316815663121,
+          "refine": null
+        },
+        {
+          "gt_id": "spring3",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring3",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.1391686925764037,
+          "iou": 0.9537685803923229,
+          "refine": null
+        },
+        {
+          "gt_id": "spring4",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring4",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.17032877090690676,
+          "iou": 0.945661091568292,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.10202898637523251,
+          "iou": 0.9209877672877689,
+          "refine": null
+        }
+      ],
+      "n_gt": 9,
+      "n_pred": 9,
+      "n_matched": 9,
+      "n_conn": 7,
+      "conn_hits": 7,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 25.05,
+        "input_tokens": 1465,
+        "output_tokens": 1070,
+        "thinking_tokens": 1846,
+        "cached": false
+      },
+      "sketch": "test_4401__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.16013389865834998,
+          "iou": 0.9577762733538735,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.36510975279683877,
+          "iou": 0.7695408826905563,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.01993341110600896,
+          "iou": 0.751867158537831,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.10422857468449089,
+          "iou": 0.9138522979204128,
+          "refine": null
+        },
+        {
+          "gt_id": "rope2",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope2",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.5207229873461978,
+          "iou": 0.7910508793577304,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.11600014643006532,
+          "iou": 0.7714807341811145,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 6,
+      "n_matched": 6,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 8.7,
+        "input_tokens": 1467,
+        "output_tokens": 517,
+        "thinking_tokens": 378,
+        "cached": false
+      },
+      "sketch": "test_4403__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.23560316220208755,
+          "iou": 0.9466832732377349,
+          "refine": null
+        },
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.06936363589826054,
+          "iou": 0.9848018139386319,
+          "refine": null,
+          "angle_err_deg": 0.00022419238268867048
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.03283496728654212,
+          "iou": 0.8079048247254994,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.1193775191775107,
+          "iou": 0.8128357084532072,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 9.75,
+        "input_tokens": 1445,
+        "output_tokens": 318,
+        "thinking_tokens": 541,
+        "cached": false
+      },
+      "sketch": "test_4404__webcam"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.1016315306496257,
+          "iou": 0.9515095622695675,
+          "refine": null,
+          "angle_err_deg": 0.3198162717184516
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.054210212911384115,
+          "iou": 0.9888950129143123,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.1254453546549086,
+          "iou": 0.889926349516308,
+          "refine": null
+        }
+      ],
+      "n_gt": 3,
+      "n_pred": 3,
+      "n_matched": 3,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 14.0,
+        "input_tokens": 1465,
+        "output_tokens": 184,
+        "thinking_tokens": 1002,
+        "cached": false
+      },
+      "sketch": "test_4405__webcam"
+    }
+  ]
+}

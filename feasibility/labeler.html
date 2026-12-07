@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sketch Labeler</title>
+<style>
+  :root { --bg:#f4f2ee; --panel:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#dedbd5; --accent:#2f6fde; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 system-ui, sans-serif; background:var(--bg); color:var(--ink);
+         display:grid; grid-template-columns:200px 1fr 300px; height:100vh; }
+  aside { background:var(--panel); border-right:1px solid var(--line); overflow:auto; padding:12px; }
+  aside.right { border-right:0; border-left:1px solid var(--line); }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:16px 0 6px; }
+  h2:first-child { margin-top:0; }
+  #images div { padding:4px 6px; border-radius:4px; cursor:pointer; display:flex; justify-content:space-between; }
+  #images div.cur { background:#e8effc; font-weight:600; }
+  #images .done { color:#2e8b57; }
+  main { position:relative; overflow:hidden; display:flex; flex-direction:column; }
+  #hint { padding:8px 12px; background:#fff8e1; border-bottom:1px solid var(--line); min-height:36px; }
+  #wrap { flex:1; display:flex; align-items:center; justify-content:center; }
+  canvas { cursor:crosshair; box-shadow:0 1px 4px rgba(0,0,0,.15); }
+  #types button { display:block; width:100%; text-align:left; margin:2px 0; padding:4px 8px; border:1px solid var(--line);
+                  background:#fff; border-radius:4px; cursor:pointer; font:inherit; }
+  #types button.on { border-color:var(--accent); background:#e8effc; }
+  .sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; }
+  #shapes div, #conns div { display:flex; justify-content:space-between; padding:2px 0; cursor:pointer; }
+  #shapes div.sel { font-weight:600; color:var(--accent); }
+  .x { color:#c0392b; cursor:pointer; padding:0 4px; }
+  kbd { background:#eee; border:1px solid #ccc; border-radius:3px; padding:0 4px; font-size:12px; }
+  .keys { color:var(--muted); font-size:12px; line-height:1.7; }
+  #status { color:var(--muted); font-size:12px; margin-top:8px; }
+</style>
+</head>
+<body>
+<aside><h2>Images</h2><div id="images"></div></aside>
+<main>
+  <div id="hint"></div>
+  <div id="wrap"><canvas id="cv"></canvas></div>
+</main>
+<aside class="right">
+  <h2>Type (keys 1-8, ⇧ to retype)</h2><div id="types"></div>
+  <h2>Shapes</h2><div id="shapes"></div>
+  <h2>Connections</h2><div id="conns"></div>
+  <h2>Keys</h2>
+  <div class="keys">
+    Drag: draw a box of the current type<br>
+    Click: select a shape<br>
+    <kbd>1</kbd>-<kbd>8</kbd> type for the next box<br>
+    <kbd>⇧</kbd>+<kbd>1</kbd>-<kbd>8</kbd> retype the selected shape<br>
+    <kbd>i</kbd> re-mark a ramp's slope (high end, then low end)<br>
+    <kbd>r</kbd>/<kbd>s</kbd>/<kbd>p</kbd> connect selected rope/spring/pivot → click target<br>
+    <kbd>a</kbd> annotation text (e.g. "2 kg")<br>
+    <kbd>Del</kbd> delete selected &nbsp; <kbd>Esc</kbd> cancel<br>
+    <kbd>→</kbd>/<kbd>←</kbd> save and go to next / previous<br>
+    <kbd>⌘S</kbd> save
+  </div>
+  <div id="status"></div>
+</aside>
+<script>
+const COLORS = { ramp:'#e67e22', ball:'#2f6fde', box:'#8e44ad', rope:'#16a085', pulley:'#c0392b',
+                 spring:'#d35400', anchor:'#7f8c8d', ground:'#27ae60' };
+const KIND_KEYS = { r:'rope', s:'spring', p:'pivot' };
+let TYPES = [], images = [], idx = -1, img = new Image();
+let shapes = [], conns = [], curType = 'ball', sel = null, dirty = false;
+let mode = 'idle', pendingKind = null, drag = null;
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const $ = id => document.getElementById(id);
+
+async function init() {
+  TYPES = (await (await fetch('/api/config')).json()).types;
+  $('types').innerHTML = TYPES.map((t, i) =>
+    `<button data-t="${t}"><span class="sw" style="background:${COLORS[t]}"></span>${i + 1} ${t}</button>`).join('');
+  $('types').onclick = e => { const b = e.target.closest('button'); if (b) setType(b.dataset.t, e.shiftKey); };
+  images = await (await fetch('/api/images')).json();
+  renderImageList();
+  if (images.length) load(Math.max(0, images.findIndex(i => !i.labeled)));
+  else hint('No flattened images. Run `python run.py flatten` first.');
+  setType(curType);
+}
+
+function renderImageList() {
+  $('images').innerHTML = images.map((im, i) =>
+    `<div class="${i === idx ? 'cur' : ''}" data-i="${i}">${im.stem}<span class="done">${im.labeled ? '✓' : ''}</span></div>`).join('');
+  $('images').onclick = async e => { const d = e.target.closest('div[data-i]'); if (d) { await save(); load(+d.dataset.i); } };
+}
+
+async function load(i) {
+  idx = i; sel = null; mode = 'idle'; dirty = false;
+  const stem = images[i].stem;
+  const r = await fetch('/api/labels/' + stem);
+  if (r.ok) { const j = await r.json(); shapes = j.shapes; conns = j.connections; }
+  else { shapes = []; conns = []; }
+  img = new Image();
+  img.onload = () => { fit(); draw(); };
+  img.src = '/flat/' + stem;
+  renderImageList(); renderLists();
+  hint(`${stem}: drag a box around every object. Ramps also need their slope marked.`);
+}
+
+function fit() {
+  const w = $('wrap'), s = Math.min((w.clientWidth - 24) / img.width, (w.clientHeight - 24) / img.height);
+  cv.width = Math.round(img.width * s); cv.height = Math.round(img.height * s);
+}
+window.onresize = () => { if (img.width) { fit(); draw(); } };
+
+const toN = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / cv.width, (e.clientY - r.top) / cv.height]; };
+const P = ([x, y]) => [x * cv.width, y * cv.height];
+const center = s => [(s.bbox[0] + s.bbox[2]) / 2, (s.bbox[1] + s.bbox[3]) / 2];
+const byId = id => shapes.find(s => s.id === id);
+
+function draw() {
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.drawImage(img, 0, 0, cv.width, cv.height);
+  ctx.font = '12px system-ui';
+  for (const c of conns) {
+    const a = byId(c.from), b = byId(c.to); if (!a || !b) continue;
+    const [ax, ay] = P(center(a)), [bx, by] = P(center(b));
+    ctx.setLineDash([6, 4]); ctx.strokeStyle = '#333'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = '#333'; ctx.fillText(c.kind, (ax + bx) / 2 + 4, (ay + by) / 2 - 4);
+  }
+  for (const s of shapes) {
+    const [x0, y0] = P([s.bbox[0], s.bbox[1]]), [x1, y1] = P([s.bbox[2], s.bbox[3]]);
+    ctx.strokeStyle = COLORS[s.type]; ctx.lineWidth = s.id === sel ? 3.5 : 2;
+    ctx.strokeRect(x0, y0, x1 - x0, y1 - y0);
+    ctx.fillStyle = COLORS[s.type];
+    ctx.fillText(s.id + (s.annotation ? ` "${s.annotation}"` : ''), x0 + 2, y0 - 4);
+    if (s.incline) {
+      const [tx, ty] = P(s.incline[0]), [bx, by] = P(s.incline[1]);
+      ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(bx, by); ctx.lineWidth = 3; ctx.stroke();
+      ctx.beginPath(); ctx.arc(tx, ty, 5, 0, 7); ctx.fill();
+    }
+  }
+  if (drag && drag.cur) {
+    const [x0, y0] = P(drag.start), [x1, y1] = P(drag.cur);
+    ctx.strokeStyle = COLORS[curType]; ctx.lineWidth = 2; ctx.setLineDash([4, 3]);
+    ctx.strokeRect(x0, y0, x1 - x0, y1 - y0); ctx.setLineDash([]);
+  }
+}
+
+function hit([x, y]) {
+  const pad = 0.006;
+  const inside = shapes.filter(s => x >= s.bbox[0] - pad && x <= s.bbox[2] + pad && y >= s.bbox[1] - pad && y <= s.bbox[3] + pad);
+  inside.sort((a, b) => (a.bbox[2] - a.bbox[0]) * (a.bbox[3] - a.bbox[1]) - (b.bbox[2] - b.bbox[0]) * (b.bbox[3] - b.bbox[1]));
+  return inside[0] || null;
+}
+
+function newId(type) { let k = 1; while (byId(type + k)) k++; return type + k; }
+
+cv.onmousedown = e => {
+  const p = toN(e);
+  if (mode === 'incline1' || mode === 'incline2') {
+    const s = byId(sel);
+    if (mode === 'incline1') { s.incline = [p, p]; mode = 'incline2'; hint('Now click the LOW end of the slope.'); }
+    else { s.incline[1] = p; mode = 'idle'; hint('Ramp done.'); }
+    dirty = true; draw(); return;
+  }
+  drag = { start: p, cur: null };
+};
+cv.onmousemove = e => { if (drag) { drag.cur = toN(e); draw(); } };
+window.onmouseup = e => {
+  if (!drag) return;
+  const d = drag; drag = null;
+  const p = d.cur || d.start;
+  const small = Math.abs(p[0] - d.start[0]) < 0.006 && Math.abs(p[1] - d.start[1]) < 0.006;
+  if (small) {
+    const h = hit(d.start);
+    if (mode === 'connect' && h && h.id !== sel) {
+      conns.push({ from: sel, to: h.id, kind: pendingKind }); dirty = true;
+      mode = 'idle'; hint(`Connected ${sel} → ${h.id} (${pendingKind}).`);
+    } else { sel = h ? h.id : null; mode = 'idle'; }
+  } else {
+    const s = { id: newId(curType), type: curType, confidence: 1, incline: null, annotation: null,
+      bbox: [Math.min(d.start[0], p[0]), Math.min(d.start[1], p[1]), Math.max(d.start[0], p[0]), Math.max(d.start[1], p[1])]
+        .map(v => Math.min(1, Math.max(0, v))) };
+    shapes.push(s); sel = s.id; dirty = true;
+    if (s.type === 'ramp') { mode = 'incline1'; hint('Click the HIGH end of the slope.'); }
+  }
+  renderLists(); draw();
+};
+
+function setType(t, retype = false) {
+  curType = t;
+  document.querySelectorAll('#types button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  const s = byId(sel);
+  if (retype && s && s.type !== t) {
+    const old = s.id; s.type = t; s.id = newId(t);
+    conns.forEach(c => { if (c.from === old) c.from = s.id; if (c.to === old) c.to = s.id; });
+    if (t !== 'ramp') s.incline = null;
+    sel = s.id; dirty = true;
+    if (t === 'ramp') { mode = 'incline1'; hint('Click the HIGH end of the slope.'); }
+    renderLists(); draw();
+  }
+}
+
+window.onkeydown = async e => {
+  if (e.target.tagName === 'INPUT') return;
+  if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); await save(); return; }
+  const n = /^Digit\d$/.test(e.code) ? parseInt(e.code.slice(5), 10) : NaN;
+  if (n >= 1 && n <= TYPES.length) { setType(TYPES[n - 1], e.shiftKey); return; }
+  const s = byId(sel);
+  if (e.key === 'Escape') { mode = 'idle'; sel = null; hint(''); }
+  else if ((e.key === 'Delete' || e.key === 'Backspace') && s) {
+    shapes = shapes.filter(x => x !== s); conns = conns.filter(c => c.from !== s.id && c.to !== s.id);
+    sel = null; dirty = true;
+  }
+  else if (KIND_KEYS[e.key] && s) { mode = 'connect'; pendingKind = KIND_KEYS[e.key]; hint(`Click what ${s.id} attaches to (${pendingKind}).`); }
+  else if (e.key === 'a' && s) { const t = prompt(`Annotation for ${s.id}`, s.annotation || ''); if (t !== null) { s.annotation = t || null; dirty = true; } }
+  else if (e.key === 'i' && s && s.type === 'ramp') { mode = 'incline1'; hint('Click the HIGH end of the slope.'); }
+  else if (e.key === 'ArrowRight' && idx < images.length - 1) { await save(); load(idx + 1); return; }
+  else if (e.key === 'ArrowLeft' && idx > 0) { await save(); load(idx - 1); return; }
+  else return;
+  renderLists(); draw();
+};
+
+function renderLists() {
+  $('shapes').innerHTML = shapes.map(s =>
+    `<div class="${s.id === sel ? 'sel' : ''}" data-id="${s.id}"><span><span class="sw" style="background:${COLORS[s.type]}"></span>${s.id}${s.type === 'ramp' && !s.incline ? ' ⚠ no slope' : ''}</span></div>`).join('') || '<span class="keys">none yet</span>';
+  $('shapes').onclick = e => { const d = e.target.closest('div[data-id]'); if (d) { sel = d.dataset.id; renderLists(); draw(); } };
+  $('conns').innerHTML = conns.map((c, i) =>
+    `<div><span>${c.from} → ${c.to} <i>${c.kind}</i></span><span class="x" data-i="${i}">✕</span></div>`).join('') || '<span class="keys">none</span>';
+  $('conns').onclick = e => { const x = e.target.closest('.x'); if (x) { conns.splice(+x.dataset.i, 1); dirty = true; renderLists(); draw(); } };
+}
+
+async function save() {
+  if (idx < 0 || !dirty) return;
+  const im = images[idx];
+  await fetch('/api/labels/' + im.stem, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ image: im.stem + '.jpg', image_size: [img.width, img.height],
+                           shapes, connections: conns, labeled_by: 'human' }) });
+  im.labeled = true; dirty = false; renderImageList();
+  $('status').textContent = `saved ${im.stem} at ${new Date().toLocaleTimeString()}`;
+}
+window.onbeforeunload = () => dirty ? true : undefined;
+
+function hint(t) { $('hint').textContent = t; }
+init();
+</script>
+</body>
+</html>

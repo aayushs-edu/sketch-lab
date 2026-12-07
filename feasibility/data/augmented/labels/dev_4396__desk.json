@@ -1,0 +1,124 @@
+{
+  "image": "dev_4396__desk.jpg",
+  "image_size": [
+    1156,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.2791307054614787,
+        0.17948959350630678,
+        0.7076789495504835,
+        0.19571516068398845
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring1",
+      "type": "spring",
+      "bbox": [
+        0.4516287373528821,
+        0.1881638731092999,
+        0.5074771449375277,
+        0.31090557742132996
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.47034411957143984,
+        0.30957910189381643,
+        0.5205328028497384,
+        0.3492856512821847
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.27577000090581255,
+        0.5909346501317388,
+        0.29083376021283147,
+        0.7518334397222773
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.2792352651953277,
+        0.7252868171779178,
+        0.8360582315968398,
+        0.7518280402581022
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "spring2",
+      "type": "spring",
+      "bbox": [
+        0.2864119291103531,
+        0.6852279101726746,
+        0.518346454428156,
+        0.7189669584418431
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5163162587324965,
+        0.6658570184134733,
+        0.6116126512520612,
+        0.7373074173389309
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "spring1",
+      "to": "anchor1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring1",
+      "to": "box1",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "anchor2",
+      "kind": "spring"
+    },
+    {
+      "from": "spring2",
+      "to": "box2",
+      "kind": "spring"
+    }
+  ],
+  "derived_from": "dev_4396 via simulated 'desk' capture"
+}

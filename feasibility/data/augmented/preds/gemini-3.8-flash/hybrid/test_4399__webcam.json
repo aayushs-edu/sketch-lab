@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1382,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.337,
+        0.193,
+        0.672,
+        0.376
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.348,
+          0.195
+        ],
+        [
+          0.668,
+          0.37
+        ]
+      ],
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.311,
+        0.19,
+        0.36,
+        0.237
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.453,
+        0.235,
+        0.522,
+        0.292
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.276,
+        0.287,
+        0.338,
+        0.335
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.305,
+        0.191,
+        0.483,
+        0.298
+      ],
+      "confidence": 0.88,
+      "incline": null,
+      "annotation": null,
+      "refine": "model"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 8.22,
+    "input_tokens": 1450,
+    "output_tokens": 396,
+    "thinking_tokens": 436,
+    "cached": false
+  }
+}

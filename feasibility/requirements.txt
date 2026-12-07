@@ -1,0 +1,4 @@
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+google-genai==3.6.1
+pillow==13.0.0

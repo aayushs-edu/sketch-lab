@@ -1,0 +1,102 @@
+{
+  "image": "test_4399__desk.jpg",
+  "image_size": [
+    1157,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.3703978214473193,
+        0.21374116931403556,
+        0.6948573382024733,
+        0.3441362430664372
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.37471373680663356,
+          0.2159504843942454
+        ],
+        [
+          0.6948245047749803,
+          0.3309769254564885
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.34095994801985874,
+        0.18002840703028358,
+        0.3824639608837231,
+        0.2128427810512084
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.4747351303614763,
+        0.21672452883444,
+        0.5498734987042532,
+        0.2643676360619606
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.2981448300181192,
+        0.2691831880978888,
+        0.3638167297051454,
+        0.30975417064180344
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.32802073277349947,
+        0.17906461214112274,
+        0.4955896312629032,
+        0.2705698832223413
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "test_4399 via simulated 'desk' capture"
+}

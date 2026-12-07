@@ -1,0 +1,73 @@
+{
+  "image": "test_4404__webcam.jpg",
+  "image_size": [
+    1311,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.20604164571214853,
+        0.4537163160171102,
+        0.865768664929173,
+        0.5300228707634532
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.49238501709036736,
+        0.33077544019483823,
+        0.7838323909993262,
+        0.49891030669763553
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.7718797870838819,
+          0.33301043835192223
+        ],
+        [
+          0.4928010668700064,
+          0.4960577878358429
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.6547792447923659,
+        0.3282781596246437,
+        0.7104524405159345,
+        0.38028758452263633
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.34580479250990426,
+        0.46548297107825903,
+        0.40296510934523144,
+        0.5126231991719047
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4404 via simulated 'webcam' capture"
+}

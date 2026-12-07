@@ -1,0 +1,119 @@
+{
+  "image_size": [
+    1033,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.3998063891577928,
+        0.25255102040816324,
+        0.5992255566311714,
+        0.33163265306122447
+      ],
+      "confidence": 0.98,
+      "incline": [
+        [
+          0.3998063891577928,
+          0.25255102040816324
+        ],
+        [
+          0.5992255566311714,
+          0.33163265306122447
+        ]
+      ],
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.2989777475451223,
+        0.1931403145498159,
+        0.3480697107453545,
+        0.22548214999996885
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.444,
+        0.233,
+        0.518,
+        0.287
+      ],
+      "confidence": 0.97,
+      "incline": null,
+      "annotation": "m1",
+      "refine": "model"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.271,
+        0.283,
+        0.333,
+        0.327
+      ],
+      "confidence": 0.97,
+      "incline": null,
+      "annotation": "m2",
+      "refine": "model"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.3388189738625363,
+        0.22193877551020408,
+        0.4666021297192643,
+        0.28061224489795916
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "pulley1",
+      "to": "ramp1",
+      "kind": "pivot"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 21.08,
+    "input_tokens": 1472,
+    "output_tokens": 631,
+    "thinking_tokens": 1590,
+    "cached": false
+  }
+}

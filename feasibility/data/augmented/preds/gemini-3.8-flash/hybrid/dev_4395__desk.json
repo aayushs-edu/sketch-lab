@@ -1,0 +1,110 @@
+{
+  "image_size": [
+    1152,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.5824652777777778,
+        0.22895408163265307,
+        0.65625,
+        0.2315051020408163
+      ],
+      "confidence": 0.85,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.4365521040227678,
+        0.22570662839072092,
+        0.5294201605849795,
+        0.29393622096703975
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5260416666666666,
+        0.25510204081632654,
+        0.5303819444444444,
+        0.4190051020408163
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.3715277777777778,
+        0.3590561224489796,
+        0.4487847222222222,
+        0.4049744897959184
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2M",
+      "refine": "opencv"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5034722222222222,
+        0.4164540816326531,
+        0.5564236111111112,
+        0.44706632653061223
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "M",
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "pulley1",
+      "to": "anchor1",
+      "kind": "pivot"
+    },
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 14.06,
+    "input_tokens": 1457,
+    "output_tokens": 613,
+    "thinking_tokens": 873,
+    "cached": false
+  }
+}

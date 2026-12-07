@@ -1,0 +1,111 @@
+{
+  "image": "test_4403__dim.jpg",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.295,
+        0.229375,
+        0.6291666666666667,
+        0.2375
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.3258333333333333,
+        0.23625,
+        0.43416666666666665,
+        0.425
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "3/2 l"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.29083333333333333,
+        0.42125,
+        0.34,
+        0.455
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "anchor2",
+      "type": "anchor",
+      "bbox": [
+        0.26166666666666666,
+        0.5575,
+        0.6425,
+        0.565625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope2",
+      "type": "rope",
+      "bbox": [
+        0.3375,
+        0.564375,
+        0.43666666666666665,
+        0.651875
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1/2 l"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.30666666666666664,
+        0.643125,
+        0.35333333333333333,
+        0.675625
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1kg"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "anchor1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "anchor2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope2",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "test_4403 via simulated 'dim' capture"
+}

@@ -1,0 +1,73 @@
+{
+  "image": "test_4392__angle.jpg",
+  "image_size": [
+    1068,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.19179931628396932,
+        0.23753235176903223,
+        0.6296743628063899,
+        0.43384815630881846
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.2236360876025477,
+          0.24296713606863765
+        ],
+        [
+          0.5899974431308678,
+          0.4215956241652895
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.2605644676122012,
+        0.2104032595359974,
+        0.3622866842334769,
+        0.2857184882485715
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2kg"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.3597011918054702,
+        0.2839133758093004,
+        0.3985062673067899,
+        0.31223890636107227
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "1kg"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.7080150339686297,
+        0.3699609817333978,
+        0.8729898620915008,
+        0.45067385611135696
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "derived_from": "test_4392 via simulated 'angle' capture"
+}

@@ -1,0 +1,109 @@
+{
+  "image_size": [
+    1200,
+    1600
+  ],
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.203,
+        0.243,
+        0.627,
+        0.434
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.21,
+          0.253
+        ],
+        [
+          0.624,
+          0.416
+        ]
+      ],
+      "annotation": null,
+      "refine": "model"
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.2674733352661133,
+        0.2169800090789795,
+        0.3641933314005534,
+        0.28952000617980955
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2kg",
+      "refine": "opencv"
+    },
+    {
+      "id": "ball2",
+      "type": "ball",
+      "bbox": [
+        0.36448332309722903,
+        0.290612496137619,
+        0.3985166565577189,
+        0.3161374962329864
+      ],
+      "confidence": 0.9,
+      "incline": null,
+      "annotation": "1kg",
+      "refine": "opencv"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.33916666666666667,
+        0.269375,
+        0.3616666666666667,
+        0.28625
+      ],
+      "confidence": 0.85,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.7058333333333333,
+        0.3725,
+        0.8483333333333334,
+        0.451875
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null,
+      "refine": "opencv"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "ball1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "ball2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 9.94,
+    "input_tokens": 1429,
+    "output_tokens": 419,
+    "thinking_tokens": 675,
+    "cached": false
+  }
+}

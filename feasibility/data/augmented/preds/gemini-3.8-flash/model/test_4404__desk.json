@@ -1,0 +1,80 @@
+{
+  "image_size": [
+    1123,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.187,
+        0.451,
+        0.853,
+        0.461
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.314,
+        0.419,
+        0.371,
+        0.456
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.452,
+        0.325,
+        0.756,
+        0.459
+      ],
+      "confidence": 0.95,
+      "incline": [
+        [
+          0.742,
+          0.325
+        ],
+        [
+          0.453,
+          0.455
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "ball1",
+      "type": "ball",
+      "bbox": [
+        0.617,
+        0.318,
+        0.681,
+        0.365
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 10.63,
+    "input_tokens": 1457,
+    "output_tokens": 386,
+    "thinking_tokens": 569,
+    "cached": false
+  }
+}

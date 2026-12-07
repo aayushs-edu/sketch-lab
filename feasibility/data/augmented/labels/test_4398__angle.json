@@ -1,0 +1,120 @@
+{
+  "image": "test_4398__angle.jpg",
+  "image_size": [
+    1101,
+    1568
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "ramp1",
+      "type": "ramp",
+      "bbox": [
+        0.22719012627545082,
+        0.21475004742142517,
+        0.7108288939196484,
+        0.38480469524392685
+      ],
+      "confidence": 1,
+      "incline": [
+        [
+          0.6720659679781272,
+          0.21646933441563643
+        ],
+        [
+          0.22914779240248515,
+          0.3833756916616321
+        ]
+      ],
+      "annotation": null
+    },
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.7160730580667897,
+        0.17891170238962933,
+        0.7663987942596914,
+        0.2166251675977872
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "anchor1",
+      "type": "anchor",
+      "bbox": [
+        0.6715397785433089,
+        0.19790885550493573,
+        0.7232427435082507,
+        0.24261411595518476
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.48493855509299616,
+        0.22868115643878387,
+        0.5502534576516067,
+        0.27647574677720993
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m2"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.7401975853481559,
+        0.25657205793993854,
+        0.8242877492025803,
+        0.3020210242779607
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "m1"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.5409272885494041,
+        0.17550158333060345,
+        0.7800054165213084,
+        0.26538529735975297
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "pulley1",
+      "to": "anchor1",
+      "kind": "pivot"
+    }
+  ],
+  "derived_from": "test_4398 via simulated 'angle' capture"
+}

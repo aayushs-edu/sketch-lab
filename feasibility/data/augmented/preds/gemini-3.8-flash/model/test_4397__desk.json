@@ -1,0 +1,45 @@
+{
+  "image_size": [
+    1259,
+    1568
+  ],
+  "shapes": [
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.255,
+        0.232,
+        0.335,
+        0.301
+      ],
+      "confidence": 0.99,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "ground1",
+      "type": "ground",
+      "bbox": [
+        0.169,
+        0.285,
+        0.668,
+        0.304
+      ],
+      "confidence": 0.98,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 24.44,
+    "input_tokens": 1438,
+    "output_tokens": 196,
+    "thinking_tokens": 1693,
+    "cached": false
+  }
+}

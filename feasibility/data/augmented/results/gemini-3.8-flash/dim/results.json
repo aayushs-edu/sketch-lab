@@ -1,0 +1,1160 @@
+{
+  "model": "gemini-3.8-flash",
+  "methods": {
+    "model": {
+      "sketches": 13,
+      "shapes": 68,
+      "recall": 0.9852941176470589,
+      "precision": 1.0,
+      "type_acc": 0.9852941176470589,
+      "median_center_err_pct": 0.1389244398945014,
+      "mean_center_err_pct": 0.27796335827267665,
+      "mean_iou": 0.8959910307364068,
+      "median_ramp_angle_err_deg": 0.7483365718608272,
+      "connection_recall": 0.9459459459459459,
+      "perfect_sketches": 12,
+      "opencv_refined_frac": null,
+      "median_latency_s": 13.84,
+      "per_type": {
+        "ramp": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.12468902503318682
+        },
+        "ball": {
+          "n": 9,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.09178779875342953
+        },
+        "box": {
+          "n": 16,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.10278637284637222
+        },
+        "rope": {
+          "n": 7,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.15811388300841897
+        },
+        "pulley": {
+          "n": 3,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.08902246907382408
+        },
+        "spring": {
+          "n": 10,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.28166110075389444
+        },
+        "anchor": {
+          "n": 11,
+          "recall": 0.9090909090909091,
+          "type_acc": 0.9090909090909091,
+          "median_center_err_pct": 0.10803083911490624
+        },
+        "ground": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.12984521269154287
+        }
+      },
+      "confusion": {}
+    },
+    "hybrid": {
+      "sketches": 13,
+      "shapes": 68,
+      "recall": 0.9558823529411765,
+      "precision": 0.9701492537313433,
+      "type_acc": 0.9558823529411765,
+      "median_center_err_pct": 0.2304886114323222,
+      "mean_center_err_pct": 0.7238805907947067,
+      "mean_iou": 0.774379746437943,
+      "median_ramp_angle_err_deg": 0.5438408529087653,
+      "connection_recall": 0.8108108108108109,
+      "perfect_sketches": 10,
+      "opencv_refined_frac": 0.7076923076923077,
+      "median_latency_s": 13.84,
+      "per_type": {
+        "ramp": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 1.121902648178803
+        },
+        "ball": {
+          "n": 9,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.17670652311918914
+        },
+        "box": {
+          "n": 16,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.16251172391248014
+        },
+        "rope": {
+          "n": 7,
+          "recall": 0.8571428571428571,
+          "type_acc": 0.8571428571428571,
+          "median_center_err_pct": 0.8283925170647113
+        },
+        "pulley": {
+          "n": 3,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 0.36749210686759204
+        },
+        "spring": {
+          "n": 10,
+          "recall": 0.9,
+          "type_acc": 0.9,
+          "median_center_err_pct": 0.3224903099319406
+        },
+        "anchor": {
+          "n": 11,
+          "recall": 0.9090909090909091,
+          "type_acc": 0.9090909090909091,
+          "median_center_err_pct": 0.10803083911490624
+        },
+        "ground": {
+          "n": 6,
+          "recall": 1.0,
+          "type_acc": 1.0,
+          "median_center_err_pct": 1.5190741442365177
+        }
+      },
+      "confusion": {}
+    }
+  },
+  "sketches": [
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.22852789764052836,
+          "iou": 0.9689770284534938,
+          "refine": null,
+          "angle_err_deg": 5.671602693130723
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.09656603957914016,
+          "iou": 0.9507230627768947,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.1557241150239753,
+          "iou": 0.960323906369292,
+          "refine": null
+        }
+      ],
+      "n_gt": 3,
+      "n_pred": 3,
+      "n_matched": 3,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 8.48,
+        "input_tokens": 1429,
+        "output_tokens": 298,
+        "thinking_tokens": 369,
+        "cached": false
+      },
+      "sketch": "dev_4391__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.08000000000000114,
+          "iou": 0.984405458089669,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.15811388300841897,
+          "iou": 0.8801020408163269,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.19678668654154322,
+          "iou": 0.8646551724137943,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.2778938646318047,
+          "iou": 0.8237912827414844,
+          "refine": null
+        },
+        {
+          "gt_id": "rope2",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope2",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.154434452114807,
+          "iou": 0.899692520080321,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.10124228365658798,
+          "iou": 0.8982505980861242,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 6,
+      "n_matched": 6,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 11.84,
+        "input_tokens": 1429,
+        "output_tokens": 522,
+        "thinking_tokens": 429,
+        "cached": false
+      },
+      "sketch": "dev_4394__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.08276472678623399,
+          "iou": 0.5512810395622899,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.09604686356149415,
+          "iou": 0.9558334776318644,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.025,
+          "iou": 0.9404591104734578,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.050249378105604,
+          "iou": 0.9672324839510091,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 3,
+      "conn_hits": 3,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 15.98,
+        "input_tokens": 1429,
+        "output_tokens": 360,
+        "thinking_tokens": 1268,
+        "cached": false
+      },
+      "sketch": "dev_4395__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.08246211251235128,
+          "iou": 0.9327278325123164,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.34713109915419316,
+          "iou": 0.7969023232575588,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.14035668847617988,
+          "iou": 0.8344099913867338,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.0943398113205646,
+          "iou": 0.9320735444330956,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.19704060495238082,
+          "iou": 0.8885331781140848,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.21931712199461684,
+          "iou": 0.9107192063929458,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.1460308186651081,
+          "iou": 0.9297750228162247,
+          "refine": null
+        }
+      ],
+      "n_gt": 7,
+      "n_pred": 7,
+      "n_matched": 7,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 14.78,
+        "input_tokens": 1429,
+        "output_tokens": 785,
+        "thinking_tokens": 836,
+        "cached": false
+      },
+      "sketch": "dev_4396__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.11045361017187226,
+          "iou": 0.9654230368759084,
+          "refine": null,
+          "angle_err_deg": 4.9975359271315405
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.04031128874149415,
+          "iou": 0.9717060810810804,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.09178779875342953,
+          "iou": 0.9207375632242781,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.1394632568098163,
+          "iou": 0.9615100108087528,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 8.84,
+        "input_tokens": 1429,
+        "output_tokens": 391,
+        "thinking_tokens": 535,
+        "cached": false
+      },
+      "sketch": "test_4392__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.1394632568098101,
+          "iou": 0.9171070772058827,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.04272001872659006,
+          "iou": 0.9786332033237256,
+          "refine": null
+        }
+      ],
+      "n_gt": 2,
+      "n_pred": 2,
+      "n_matched": 2,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 5.83,
+        "input_tokens": 1429,
+        "output_tokens": 89,
+        "thinking_tokens": 232,
+        "cached": false
+      },
+      "sketch": "test_4397__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.05315072906367517,
+          "iou": 0.987244790998296,
+          "refine": null,
+          "angle_err_deg": 0.017775778383555263
+        },
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.08902246907382408,
+          "iou": 0.9014423076923097,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": false
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.08499999999999894,
+          "iou": 0.8712121212121232,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.0806225774829883,
+          "iou": 0.8919951380447977,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.21708293346092203,
+          "iou": 0.9428465659836995,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 5,
+      "n_matched": 5,
+      "n_conn": 4,
+      "conn_hits": 2,
+      "perfect": false,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 40.74,
+        "input_tokens": 1429,
+        "output_tokens": 594,
+        "thinking_tokens": 3509,
+        "cached": false
+      },
+      "sketch": "test_4398__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.21023796041628595,
+          "iou": 0.9486976601482394,
+          "refine": null,
+          "angle_err_deg": 1.0234773596910962
+        },
+        {
+          "gt_id": "pulley1",
+          "gt_type": "pulley",
+          "matched": true,
+          "pred_id": "pulley1",
+          "pred_type": "pulley",
+          "type_ok": true,
+          "center_err_pct": 0.18927493230747658,
+          "iou": 0.8618891969051264,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.11543396380615481,
+          "iou": 0.9121691302853203,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.024999999999999432,
+          "iou": 0.9277343750000014,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.15,
+          "iou": 0.9228142955149643,
+          "refine": null
+        }
+      ],
+      "n_gt": 5,
+      "n_pred": 5,
+      "n_matched": 5,
+      "n_conn": 3,
+      "conn_hits": 3,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 16.33,
+        "input_tokens": 1429,
+        "output_tokens": 473,
+        "thinking_tokens": 1128,
+        "cached": false
+      },
+      "sketch": "test_4399__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.11011357772772723,
+          "iou": 0.9386044932855299,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.3224903099319406,
+          "iou": 0.8021121953178343,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.4512482686947424,
+          "iou": 0.7280016715856543,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.18500000000000075,
+          "iou": 0.9297753902448515,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.10594810050208527,
+          "iou": 0.9595795994083958,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.0626498204307049,
+          "iou": 0.9484702093397774,
+          "refine": null
+        },
+        {
+          "gt_id": "spring3",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring3",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.24083189157584828,
+          "iou": 0.8720724471739346,
+          "refine": null
+        },
+        {
+          "gt_id": "spring4",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring4",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.16224980739588013,
+          "iou": 0.8907596237451575,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.09013878188658964,
+          "iou": 0.9306208766085265,
+          "refine": null
+        }
+      ],
+      "n_gt": 9,
+      "n_pred": 9,
+      "n_matched": 9,
+      "n_conn": 8,
+      "conn_hits": 8,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 14.9,
+        "input_tokens": 1429,
+        "output_tokens": 691,
+        "thinking_tokens": 1009,
+        "cached": false
+      },
+      "sketch": "test_4400__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "ceiling1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.05220153254455373,
+          "iou": 0.965969483970512,
+          "refine": null
+        },
+        {
+          "gt_id": "spring1",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring1",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.7850636916836743,
+          "iou": 0.6702527322404391,
+          "refine": null
+        },
+        {
+          "gt_id": "spring2",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring2",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.8592147577875933,
+          "iou": 0.7167352537722933,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.0751664818918646,
+          "iou": 0.8798310250946962,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "wall1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.24418230894149312,
+          "iou": 0.9293681936422569,
+          "refine": null
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.27294688127912486,
+          "iou": 0.9023108347997264,
+          "refine": null
+        },
+        {
+          "gt_id": "spring3",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring3",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.14080127840329038,
+          "iou": 0.9654185844010463,
+          "refine": null
+        },
+        {
+          "gt_id": "spring4",
+          "gt_type": "spring",
+          "matched": true,
+          "pred_id": "spring4",
+          "pred_type": "spring",
+          "type_ok": true,
+          "center_err_pct": 0.13313526955694532,
+          "iou": 0.9325567136725937,
+          "refine": null
+        },
+        {
+          "gt_id": "box2",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box2",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.17734147850968593,
+          "iou": 0.9019680329639268,
+          "refine": null
+        }
+      ],
+      "n_gt": 9,
+      "n_pred": 9,
+      "n_matched": 9,
+      "n_conn": 7,
+      "conn_hits": 7,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 18.98,
+        "input_tokens": 1429,
+        "output_tokens": 1069,
+        "thinking_tokens": 985,
+        "cached": false
+      },
+      "sketch": "test_4401__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "anchor1",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor1",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.2846928169097336,
+          "iou": 0.8376954818154767,
+          "refine": null
+        },
+        {
+          "gt_id": "rope1",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope1",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.1802775637731982,
+          "iou": 0.914186205846529,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.1054751155486436,
+          "iou": 0.8522727272727273,
+          "refine": null
+        },
+        {
+          "gt_id": "anchor2",
+          "gt_type": "anchor",
+          "matched": true,
+          "pred_id": "anchor2",
+          "pred_type": "anchor",
+          "type_ok": true,
+          "center_err_pct": 0.17677669529663897,
+          "iou": 0.8880696158220254,
+          "refine": null
+        },
+        {
+          "gt_id": "rope2",
+          "gt_type": "rope",
+          "matched": true,
+          "pred_id": "rope2",
+          "pred_type": "rope",
+          "type_ok": true,
+          "center_err_pct": 0.4383206588788626,
+          "iou": 0.8304093567251458,
+          "refine": null
+        },
+        {
+          "gt_id": "ball2",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball2",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.06708203932499114,
+          "iou": 0.9018404907975465,
+          "refine": null
+        }
+      ],
+      "n_gt": 6,
+      "n_pred": 6,
+      "n_matched": 6,
+      "n_conn": 4,
+      "conn_hits": 4,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 13.84,
+        "input_tokens": 1429,
+        "output_tokens": 522,
+        "thinking_tokens": 812,
+        "cached": false
+      },
+      "sketch": "test_4403__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 0.011180339887496405,
+          "iou": 0.9879069645958782,
+          "refine": null
+        },
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.1389244398945014,
+          "iou": 0.9577466786079334,
+          "refine": null,
+          "angle_err_deg": 0.13822000043952798
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.07648529270389133,
+          "iou": 0.8442540322580645,
+          "refine": null
+        },
+        {
+          "gt_id": "box1",
+          "gt_type": "box",
+          "matched": true,
+          "pred_id": "box1",
+          "pred_type": "box",
+          "type_ok": true,
+          "center_err_pct": 0.011180339887501492,
+          "iou": 0.9196671784458408,
+          "refine": null
+        }
+      ],
+      "n_gt": 4,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 9.82,
+        "input_tokens": 1429,
+        "output_tokens": 386,
+        "thinking_tokens": 543,
+        "cached": false
+      },
+      "sketch": "test_4404__dim"
+    },
+    {
+      "rows": [
+        {
+          "gt_id": "ramp1",
+          "gt_type": "ramp",
+          "matched": true,
+          "pred_id": "ramp1",
+          "pred_type": "ramp",
+          "type_ok": true,
+          "center_err_pct": 0.0672681202353678,
+          "iou": 0.9734999085056473,
+          "refine": null,
+          "angle_err_deg": 0.4731957840305583
+        },
+        {
+          "gt_id": "ground1",
+          "gt_type": "ground",
+          "matched": true,
+          "pred_id": "ground1",
+          "pred_type": "ground",
+          "type_ok": true,
+          "center_err_pct": 7.84000637754843,
+          "iou": 0.5860910673212764,
+          "refine": null
+        },
+        {
+          "gt_id": "ball1",
+          "gt_type": "ball",
+          "matched": true,
+          "pred_id": "ball1",
+          "pred_type": "ball",
+          "type_ok": true,
+          "center_err_pct": 0.04609772228646259,
+          "iou": 0.9193211553945259,
+          "refine": null
+        }
+      ],
+      "n_gt": 3,
+      "n_pred": 3,
+      "n_matched": 3,
+      "n_conn": 0,
+      "conn_hits": 0,
+      "perfect": true,
+      "meta": {
+        "model": "gemini-3.8-flash",
+        "resolved_model": "gemini-3.8-flash",
+        "prompt_version": "v1",
+        "latency_s": 13.29,
+        "input_tokens": 1429,
+        "output_tokens": 301,
+        "thinking_tokens": 966,
+        "cached": false
+      },
+      "sketch": "test_4405__dim"
+    }
+  ]
+}

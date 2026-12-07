@@ -1,0 +1,87 @@
+{
+  "image_size": [
+    1600,
+    900
+  ],
+  "shapes": [
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.48,
+        0.273,
+        0.526,
+        0.349
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.461,
+        0.401,
+        0.495,
+        0.454
+      ],
+      "confidence": 0.95,
+      "incline": null,
+      "annotation": "2M"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.509,
+        0.454,
+        0.534,
+        0.494
+      ],
+      "confidence": 0.93,
+      "incline": null,
+      "annotation": "M"
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.474,
+        0.273,
+        0.527,
+        0.462
+      ],
+      "confidence": 0.92,
+      "incline": null,
+      "annotation": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "resolved_model": "gemini-3.8-flash",
+    "prompt_version": "v1",
+    "latency_s": 17.02,
+    "input_tokens": 1465,
+    "output_tokens": 490,
+    "thinking_tokens": 834,
+    "cached": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "image": "dev_4395__angle.jpg",
+  "image_size": [
+    1568,
+    1451
+  ],
+  "labeled_by": "Claude Opus 5.5, read by eye from gridded zoomed crops; not derived from any model or OpenCV output",
+  "shapes": [
+    {
+      "id": "pulley1",
+      "type": "pulley",
+      "bbox": [
+        0.4852849742634139,
+        0.3342949203504899,
+        0.5716001097491819,
+        0.4148483340310894
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "rope1",
+      "type": "rope",
+      "bbox": [
+        0.46512806380839733,
+        0.31842438410352053,
+        0.5833575990787292,
+        0.5993586267968478
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": null
+    },
+    {
+      "id": "box1",
+      "type": "box",
+      "bbox": [
+        0.41933712905333015,
+        0.510222619524241,
+        0.5042165749369684,
+        0.5877850216537546
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "2M"
+    },
+    {
+      "id": "box2",
+      "type": "box",
+      "bbox": [
+        0.5543797716188688,
+        0.5802337604811936,
+        0.6095843869378126,
+        0.6335439609525677
+      ],
+      "confidence": 1,
+      "incline": null,
+      "annotation": "M"
+    }
+  ],
+  "connections": [
+    {
+      "from": "rope1",
+      "to": "box1",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "box2",
+      "kind": "rope"
+    },
+    {
+      "from": "rope1",
+      "to": "pulley1",
+      "kind": "rope"
+    }
+  ],
+  "derived_from": "dev_4395 via simulated 'angle' capture"
+}
