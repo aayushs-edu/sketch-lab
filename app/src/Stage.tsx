@@ -22,6 +22,7 @@ interface Props {
   showBodies: boolean;
   showVectors: boolean;
   showTrail?: boolean;
+  speed?: number; // playback rate: simulated seconds per real second
   options?: BuildOptions;
   runMs?: number;
   onPhase?: (p: Phase) => void;
@@ -121,7 +122,7 @@ function prepare(sample: Sample, opts: BuildOptions): Prepared {
 
 const ease = (t: number) => 1 - (1 - t) ** 3;
 
-export default function Stage({ sample, runId, showBodies, showVectors, showTrail = true, options, runMs = RUN_MS, onPhase, onNotes, onStep, onDone }: Props) {
+export default function Stage({ sample, runId, showBodies, showVectors, showTrail = true, speed = 1, options, runMs = RUN_MS, onPhase, onNotes, onStep, onDone }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const showRef = useRef(showBodies);
   showRef.current = showBodies;
@@ -129,6 +130,8 @@ export default function Stage({ sample, runId, showBodies, showVectors, showTrai
   vectorsRef.current = showVectors;
   const trailRef = useRef(showTrail);
   trailRef.current = showTrail;
+  const speedRef = useRef(speed);
+  speedRef.current = speed;
   const cb = useRef({ onPhase, onNotes, onStep, onDone });
   cb.current = { onPhase, onNotes, onStep, onDone };
 
@@ -163,7 +166,7 @@ export default function Stage({ sample, runId, showBodies, showVectors, showTrai
         lift = 1;
       }
       if (phase === "running") {
-        const dt = Math.min(50, now - last); // a stalled tab should not fling bodies
+        const dt = Math.min(50, now - last) * speedRef.current; // a stalled tab should not fling bodies
         last = now;
         step(world, dt, (ms) => {
           vectors.record(ms);
@@ -176,7 +179,7 @@ export default function Stage({ sample, runId, showBodies, showVectors, showTrai
           cb.current.onPhase?.(phase);
         }
       }
-      draw(ctx, canvas, prep, sprites, background, lift, showRef.current, vectorsRef.current ? vectors : null, trailRef.current ? strobe : null, phase, W, H);
+      draw(ctx, canvas, prep, sprites, background, lift, showRef.current, vectorsRef.current ? vectors : null, trailRef.current ? strobe : null, phase, speedRef.current, W, H);
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
@@ -197,6 +200,7 @@ function draw(
   vectors: Vectors | null,
   strobe: Strobe | null,
   phase: Phase,
+  speed: number,
   W: number,
   H: number,
 ) {
@@ -285,6 +289,22 @@ function draw(
   }
 
   if (showBodies) drawBodies(ctx, prep.world, s);
+  if (speed !== 1 && (phase === "lifting" || phase === "running")) {
+    // say so on screen, so a recording in slow or fast motion is never mistaken for real time
+    ctx.save();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const text = `${speed}× ${speed < 1 ? "slow motion" : "speed"}`;
+    ctx.font = "600 13px ui-sans-serif, system-ui, -apple-system, sans-serif";
+    const w = ctx.measureText(text).width + 20;
+    ctx.fillStyle = "rgba(30, 28, 24, 0.75)";
+    ctx.beginPath();
+    ctx.roundRect(cw - w - 12, 12, w, 26, 13);
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, cw - w - 2, 25);
+    ctx.restore();
+  }
   if (vectors) {
     vectors.draw(ctx, s, at, phase === "running" || phase === "done");
     Vectors.scaleBar(ctx, v.x + 0.04 * v.w, v.y + v.h - 0.05 * v.h, s);

@@ -5,6 +5,7 @@ Record every shot from the **deployed** build, as real app output (rules: never 
 URL tricks (all real app output, no edits):
 - `?sample=<id>&lab&clean` shows only the page, with no panels (for the hook shot); click nothing, and add `&autorun=1500` so it starts after 1.5 s.
 - `?sample=<id>&lab` opens straight on the predict screen.
+- `&speed=0.25` starts in slow motion (0.1, 0.25, 0.5, 1 or 2); the stage shows a "0.25× slow motion" badge, so the recording stays honest. Use it for the springs.
 - Sample ids: `test_4404` ball and box, `test_4392` two balls, `dev_4394` pendulums, `dev_4395` pulley, `test_4400` springs, `test_4397` box on floor, `test_4398` box on a ramp over a pulley.
 
 Draw these before recording, in **dark pencil or pen**, on white paper, with the whole sheet in frame on a darker table:

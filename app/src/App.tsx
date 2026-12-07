@@ -127,6 +127,7 @@ export default function App() {
             sample={screen.sample}
             clean={clean}
             autoChoose={params.get("choose")}
+            speed={Number(params.get("speed")) || 1}
             autoRun={params.has("autorun") ? Number(params.get("autorun")) || 800 : null}
             onEdit={() => setScreen({ ...screen, name: "check" })}
             onNew={() => setScreen({ name: "start" })}

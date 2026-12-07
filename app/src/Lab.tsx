@@ -13,11 +13,13 @@ interface Props {
   autoChoose?: string | null; // for scripted screenshots: pick this choice id at once
   autoRun?: number | null; // for recording: run after this many ms when there is no question
   clean?: boolean;
+  speed?: number; // starting playback rate, from ?speed=
 }
 
 const NO_OPTIONS: BuildOptions = {};
+const SPEEDS = [0.1, 0.25, 0.5, 1, 2];
 
-export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean }: Props) {
+export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean, speed: speed0 = 1 }: Props) {
   const question = useMemo(() => {
     const { width: W, height: H } = sample.flat;
     return questionFor(buildWorld(sample.scene, W, H, inkOf(sample)));
@@ -35,6 +37,7 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean 
   const [showVectors, setShowVectors] = useState(true);
   const [showBodies, setShowBodies] = useState(false);
   const [showTrail, setShowTrail] = useState(true);
+  const [speed, setSpeed] = useState(speed0);
   const measure = useRef<Measure | null>(null);
   const isRetry = useRef(false);
   const autoDone = useRef(false);
@@ -92,6 +95,7 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean 
           showBodies={showBodies}
           showVectors={showVectors}
           showTrail={showTrail}
+          speed={speed}
           options={options}
           runMs={question?.runMs}
           onPhase={setPhase}
@@ -106,6 +110,14 @@ export default function Lab({ sample, onEdit, onNew, autoChoose, autoRun, clean 
         />
         {!clean && (
           <div className="stage-tools">
+            <div className="speed" role="group" aria-label="Playback speed">
+              <span>Speed</span>
+              {SPEEDS.map((x) => (
+                <button key={x} className={x === speed ? "on" : ""} aria-pressed={x === speed} onClick={() => setSpeed(x)}>
+                  {x}×
+                </button>
+              ))}
+            </div>
             <label>
               <input type="checkbox" checked={showVectors} onChange={(e) => setShowVectors(e.target.checked)} /> Forces and velocity
             </label>
